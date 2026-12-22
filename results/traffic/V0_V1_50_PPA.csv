@@ -1,0 +1,22 @@
+Parameter,V0,V1
+Technology nm,130,130
+Frequency MHz,50,50
+Injection probability percent,50,50
+Area um2,59238.064,47126.448
+Total power mW,3.770,0.898
+Internal power mW,3.470,0.627
+Switching power mW,0.299,0.272
+Sequential power mW,3.360,0.457
+Combinational power mW,0.409,0.363
+Clock power mW,0,0.0787
+Energy per flit pJ,38.36,9.14
+Flits sent,19865,19865
+Flits received,19865,19865
+Throughput flits per cycle,1.9835,1.9835
+Average latency cycles,15.6182,15.6182
+Maximum latency cycles,39,39
+Annotated pins,17458,16298
+Unannotated pins,0,0
+Area reduction percent,0,20.45
+Power reduction percent,0,76.18
+Analysis type,Pre-layout VCD,Pre-layout VCD

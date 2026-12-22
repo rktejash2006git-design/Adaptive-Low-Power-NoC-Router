@@ -1,0 +1,20 @@
+Parameter,V0,V1
+Technology nm,130,130
+Voltage V,1.8,1.8
+Temperature C,25,25
+Frequency MHz,50,50
+Standard cells,4174,4214
+Storage registers,1280,1280
+ICG cells,0,40
+Area um2,59238.064,47126.448
+Internal power mW,5.73,2.88
+Switching power mW,2.44,2.39
+Leakage power mW,0.0000192,0.0000189
+Sequential power mW,3.91,0.999
+Combinational power mW,4.25,4.17
+Total power mW,8.17,5.26
+Setup slack ns,Pending,8.958
+Hold slack ns,0.3436,0.3436
+Area reduction percent,0,20.45
+Power reduction percent,0,35.62
+Analysis type,Pre-layout,Pre-layout

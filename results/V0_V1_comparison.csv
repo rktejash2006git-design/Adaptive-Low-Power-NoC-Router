@@ -1,0 +1,14 @@
+Parameter,V0,V1
+Technology nm,130,130
+Voltage V,1.8,1.8
+Temperature C,25,25
+Standard cells,4174,4214
+Storage flip-flops,1280,1280
+Control flip-flops,95,95
+ICG cells,0,40
+Sequential area um2,40814.144,28001.856
+Total area um2,59238.064,47126.448
+Area reduction percent,0,20.45
+Dynamic power,Pending,Pending
+Leakage power,Pending,Pending
+Timing,Pending,Pending

@@ -1,0 +1,14 @@
+VCD info: dumpfile waveforms/traffic/V0_25.vcd opened for output.
+================================
+NOC TRAFFIC TEST RESULTS
+================================
+Injection rate     : 25%
+Simulation cycles  : 10000
+Flits sent         : 12474
+Flits received     : 12474
+Throughput         : 1.2472 flits/cycle
+Average latency    : 1.5227 cycles
+Maximum latency    : 16 cycles
+ALL TRAFFIC TESTS PASSED
+================================
+tb/tb_router_traffic.sv:245: $finish called at 202120000 (1ps)

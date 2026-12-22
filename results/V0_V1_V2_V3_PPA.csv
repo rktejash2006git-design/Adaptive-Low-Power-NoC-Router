@@ -1,0 +1,13 @@
+Parameter,V0,V1,V2,V3
+Area_um2,59238.064,47126.448,60745.760,48634.144
+Power_10_mW,3.340,0.434,3.260,0.349
+Power_50_mW,3.770,0.898,3.770,0.896
+Setup_slack_ns,8.96,8.96,7.39,8.89
+Hold_slack_ns,0.34,0.34,0.34,0.34
+Latency_10_cycles,1.0996,1.0996,0.0996,0.0996
+Latency_50_cycles,15.6182,15.6182,15.5995,15.5995
+Throughput_10,0.5029,0.5029,0.5029,0.5029
+Throughput_50,1.9835,1.9835,1.9830,1.9830
+Clock_gating,No,Yes,No,Yes
+Buffer_bypass,No,No,Yes,Yes
+Analysis_type,Pre-layout,Pre-layout,Pre-layout,Pre-layout

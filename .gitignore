@@ -1,0 +1,82 @@
+
+# Large generated artifacts
+*.vcd
+*.fst
+*.ext
+*.mag
+*.odb
+*.vvp
+*.pyc
+__pycache__/
+
+# Third-party PDK libraries
+/libs/
+
+# Generated directories
+/waveforms/
+/synthesis/
+/physical/extracted/
+/physical/sim/
+/physical/waveforms/
+/physical/db/
+/physical/guides/
+
+# Include selected final physical results only
+/physical/def/*
+!/physical/def/V0_eco_antenna_fixed.def
+!/physical/def/G01_eco_antenna_fixed.def
+
+/physical/spef/*
+!/physical/spef/V0_eco_extracted.spef
+!/physical/spef/G01_eco_extracted.spef
+
+/physical/gds/*
+!/physical/gds/V0_final.gds
+!/physical/gds/G01_final.gds
+
+# Intermediate LVS files
+/physical/lvs/*
+!/physical/lvs/V0_native_LVS_report.txt
+!/physical/lvs/G01_native_LVS_report.txt
+
+# Credentials and temporary files
+.env
+.env.*
+*.pem
+*.key
+*.swp
+.DS_Store
+
+# Historical generated outputs
+/versions/**/synthesis/
+/versions/**/*_netlist.json
+/versions/**/*_netlist.v
+
+# Track only selected physical design directories
+/physical/*
+!/physical/scripts/
+!/physical/def/
+!/physical/spef/
+!/physical/gds/
+!/physical/drc/
+!/physical/lvs/
+!/physical/logs/
+!/physical/V0_final_sim.v
+!/physical/G01_final_sim.v
+!/physical/V0_eco_antenna_fixed.v
+!/physical/G01_eco_antenna_fixed.v
+
+# Final verification reports
+/physical/drc/*
+!/physical/drc/*.lyrdb
+
+# Selected final logs
+/physical/logs/*
+!/physical/logs/*_final_*.log
+!/physical/logs/*_eco_audit.log
+!/physical/logs/*_eco_extraction.log
+!/physical/logs/*_eco_antenna_repair.log
+!/physical/logs/*_BEOL_DRC.log
+!/physical/logs/*_FEOL_optimized.log
+!/physical/logs/*_native_LVS.log
+!/physical/logs/*_magic_extraction.log

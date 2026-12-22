@@ -1,0 +1,21 @@
+Project: Adaptive Low-Power NoC Router
+Completed stage: 63
+Latest architecture: V5
+Technology: SKY130
+Frequency: 50 MHz
+
+V5:
+Area: 48736.7424 um2
+Gated flip-flops: 1325
+ICG cells: 50
+Power at 10% traffic: 0.272 mW
+Power at 50% traffic: 0.837 mW
+Setup slack: 8.35 ns
+Hold slack: 0.36 ns
+TNS: 0
+Gate-level traffic tests: PASSED
+
+Analysis: Preliminary pre-layout PPA
+
+Next stage: 64
+Complete traffic sweep and clock-gating granularity study.

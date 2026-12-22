@@ -1,0 +1,13 @@
+================================
+NOC TRAFFIC TEST RESULTS
+================================
+Injection rate     : 75%
+Simulation cycles  : 10000
+Flits sent         : 20002
+Flits received     : 20002
+Throughput         : 1.9960 flits/cycle
+Average latency    : 18.5663 cycles
+Maximum latency    : 39 cycles
+ALL TRAFFIC TESTS PASSED
+================================
+tb/tb_router_traffic.sv:245: $finish called at 202180000 (1ps)

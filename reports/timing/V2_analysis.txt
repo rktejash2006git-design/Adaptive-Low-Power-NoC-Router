@@ -1,0 +1,105 @@
+OpenSTA 3.1.0  Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+================================
+V2 SETUP TIMING ANALYSIS
+================================
+Startpoint: _5980_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _6079_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _5980_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   2.2031    2.2031 ^ _5980_/Q (sky130_fd_sc_hd__dfrtp_1)
+   1.4860    3.6891 v _3577_/X (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+   0.6476    4.3367 v _3865_/X (sky130_fd_sc_hd__a221o_1)
+   0.2689    4.6056 ^ _3910_/Y (sky130_fd_sc_hd__o22ai_1)
+   0.1299    4.7355 v _3989_/Y (sky130_fd_sc_hd__o211ai_1)
+   0.3614    5.0969 v _5663_/X (sky130_fd_sc_hd__o31a_1)
+   0.4745    5.5714 v _5680_/X (sky130_fd_sc_hd__mux4_2)
+   0.4878    6.0592 ^ _5682_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.2396    6.2988 v _5685_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.2419    6.5407 v _5714_/X (sky130_fd_sc_hd__o21a_1)
+   0.2703    6.8110 v _5728_/X (sky130_fd_sc_hd__a211o_1)
+   0.1352    6.9462 ^ _5737_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.5677    7.5139 v _5739_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.4154    7.9293 ^ _2939_/Y (sky130_fd_sc_hd__a222oi_1)
+   0.2772    8.2066 ^ _2940_/X (sky130_fd_sc_hd__and3_1)
+   0.1992    8.4058 v _2956_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.0996    8.5054 ^ _2957_/Y (sky130_fd_sc_hd__clkinv_1)
+   0.0740    8.5795 v _3021_/Y (sky130_fd_sc_hd__nand2_1)
+   3.4151   11.9946 ^ _3028_/Y (sky130_fd_sc_hd__nor4b_1)
+   0.0000   11.9946 ^ _6079_/DE (sky130_fd_sc_hd__edfxtp_1)
+            11.9946   data arrival time
+
+  20.0000   20.0000   clock clk (rise edge)
+   0.0000   20.0000   clock network delay (ideal)
+  -0.1000   19.9000   clock uncertainty
+   0.0000   19.9000   clock reconvergence pessimism
+            19.9000 ^ _6079_/CLK (sky130_fd_sc_hd__edfxtp_1)
+  -0.5131   19.3869   library setup time
+            19.3869   data required time
+-------------------------------------------------------------
+            19.3869   data required time
+           -11.9946   data arrival time
+-------------------------------------------------------------
+             7.3924   slack (MET)
+
+
+worst slack max 7.39
+tns max 0.00
+================================
+V2 HOLD TIMING ANALYSIS
+================================
+Startpoint: _5935_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _5935_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _5935_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.3076    0.3076 ^ _5935_/Q (sky130_fd_sc_hd__dfrtp_1)
+   0.0408    0.3484 v _3098_/Y (sky130_fd_sc_hd__nand2_1)
+   0.0520    0.4005 ^ _3101_/Y (sky130_fd_sc_hd__o21ai_0)
+   0.0000    0.4005 ^ _5935_/D (sky130_fd_sc_hd__dfrtp_1)
+             0.4005   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.1000    0.1000   clock uncertainty
+   0.0000    0.1000   clock reconvergence pessimism
+             0.1000 ^ _5935_/CLK (sky130_fd_sc_hd__dfrtp_1)
+  -0.0432    0.0568   library hold time
+             0.0568   data required time
+-------------------------------------------------------------
+             0.0568   data required time
+            -0.4005   data arrival time
+-------------------------------------------------------------
+             0.3436   slack (MET)
+
+
+worst slack min 0.34
+================================
+V2 PRELIMINARY POWER ANALYSIS
+================================
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             3.54e-03   3.75e-04   1.27e-08   3.92e-03  46.8%
+Combinational          2.32e-03   2.13e-03   6.96e-09   4.45e-03  53.2%
+Clock                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  5.86e-03   2.51e-03   1.97e-08   8.37e-03 100.0%
+                          70.0%      30.0%       0.0%

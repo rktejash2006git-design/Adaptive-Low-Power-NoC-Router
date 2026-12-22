@@ -1,0 +1,12 @@
+VCD info: dumpfile waveforms/traffic/V1_0.vcd opened for output.
+================================
+NOC TRAFFIC TEST RESULTS
+================================
+Injection rate     : 0%
+Simulation cycles  : 10000
+Flits sent         : 0
+Flits received     : 0
+Throughput         : 0.0000 flits/cycle
+ALL TRAFFIC TESTS PASSED
+================================
+tb/tb_router_traffic.sv:245: $finish called at 202100000 (1ps)

@@ -1,0 +1,7 @@
+==============================
+EXHAUSTIVE XY ROUTING TEST
+Source routers : 16
+Destinations   : 16
+Passed         : 256 / 256
+==============================
+tb/tb_xy_exhaustive.v:78: $finish called at 160000 (1ps)

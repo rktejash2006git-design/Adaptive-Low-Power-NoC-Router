@@ -1,0 +1,4 @@
+Traffic_pattern,V0_power_mW,G01_power_mW,Power_reduction_percent,V0_simulation_time_ns,G01_simulation_time_ns,Flits_received,V0_energy_per_flit_pJ,G01_energy_per_flit_pJ,Energy_reduction_percent
+Uniform,5.433796,0.963357,82.271,40130.0,40110.0,2566,84.979826,15.058559,82.2798
+Hotspot,5.144188,0.818762,84.0837,53690.0,53690.0,2566,107.635017,17.131473,84.0837
+Burst,5.058861,0.597355,88.1919,40150.0,40110.0,1271,159.805877,18.85123,88.2037

@@ -1,0 +1,13 @@
+VCD info: dumpfile waveforms/fifo_random.vcd opened for output.
+==============================
+RANDOM FIFO TEST RESULTS
+==============================
+Accepted writes   : 473
+Completed reads   : 473
+Simultaneous R/W  : 210
+Blocked writes    : 7
+Blocked reads     : 67
+Data errors       : 0
+Final occupancy   : 0
+ALL RANDOM TESTS PASSED
+tb/tb_fifo_random.v:137: $finish called at 20280000 (1ps)

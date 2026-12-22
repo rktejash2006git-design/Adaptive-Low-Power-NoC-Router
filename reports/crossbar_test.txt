@@ -1,0 +1,35 @@
+VCD info: dumpfile waveforms/crossbar.vcd opened for output.
+PASS: Idle condition
+PASS: Input 0 -> Output 0
+PASS: Input 1 -> Output 0
+PASS: Input 2 -> Output 0
+PASS: Input 3 -> Output 0
+PASS: Input 4 -> Output 0
+PASS: Input 0 -> Output 1
+PASS: Input 1 -> Output 1
+PASS: Input 2 -> Output 1
+PASS: Input 3 -> Output 1
+PASS: Input 4 -> Output 1
+PASS: Input 0 -> Output 2
+PASS: Input 1 -> Output 2
+PASS: Input 2 -> Output 2
+PASS: Input 3 -> Output 2
+PASS: Input 4 -> Output 2
+PASS: Input 0 -> Output 3
+PASS: Input 1 -> Output 3
+PASS: Input 2 -> Output 3
+PASS: Input 3 -> Output 3
+PASS: Input 4 -> Output 3
+PASS: Input 0 -> Output 4
+PASS: Input 1 -> Output 4
+PASS: Input 2 -> Output 4
+PASS: Input 3 -> Output 4
+PASS: Input 4 -> Output 4
+PASS: Five parallel transfers
+PASS: Reverse permutation
+============================
+CROSSBAR TEST RESULTS
+Individual paths: 25 / 25
+ALL CROSSBAR TESTS PASSED
+============================
+tb/tb_noc_crossbar.v:119: $finish called at 280000 (1ps)

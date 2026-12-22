@@ -1,0 +1,20 @@
+VCD info: dumpfile waveforms/rr_arbiter.vcd opened for output.
+PASS: Idle condition
+PASS: Grant = 00001
+PASS: Grant = 00010
+PASS: Grant = 00100
+PASS: Grant = 01000
+PASS: Grant = 10000
+PASS: Grant = 00001
+PASS: Grant = 00010
+PASS: Grant = 00100
+PASS: Grant = 01000
+PASS: Grant = 10000
+PASS: Backpressure
+PASS: Single request
+PASS: Return to idle
+============================
+Round-robin grants: 10 / 10
+ALL ARBITER TESTS PASSED
+============================
+tb/tb_rr_arbiter.v:110: $finish called at 381000 (1ps)

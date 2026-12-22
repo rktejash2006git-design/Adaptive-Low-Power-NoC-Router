@@ -1,0 +1,74 @@
+
+================================
+UNIFORM
+================================
+
+V0
+Power  : 3.7133 +/- 0.0058 mW
+Energy : 58.4949 +/- 0.6953 pJ/flit
+Energy savings: 0.00%
+
+V3
+Power  : 0.7020 +/- 0.0085 mW
+Energy : 11.0502 +/- 0.0831 pJ/flit
+Energy savings: 81.11%
+
+G01
+Power  : 0.5827 +/- 0.0090 mW
+Energy : 9.1715 +/- 0.0806 pJ/flit
+Energy savings: 84.32%
+
+G02
+Power  : 0.5847 +/- 0.0096 mW
+Energy : 9.2030 +/- 0.0961 pJ/flit
+Energy savings: 84.27%
+
+================================
+HOTSPOT
+================================
+
+V0
+Power  : 3.4967 +/- 0.0058 mW
+Energy : 74.6023 +/- 1.2532 pJ/flit
+Energy savings: 0.00%
+
+V3
+Power  : 0.6110 +/- 0.0050 mW
+Energy : 13.0237 +/- 0.1201 pJ/flit
+Energy savings: 82.54%
+
+G01
+Power  : 0.4900 +/- 0.0060 mW
+Energy : 10.4440 +/- 0.0571 pJ/flit
+Energy savings: 86.00%
+
+G02
+Power  : 0.4960 +/- 0.0050 mW
+Energy : 10.5722 +/- 0.0785 pJ/flit
+Energy savings: 85.83%
+
+================================
+BURST
+================================
+
+V0
+Power  : 3.4367 +/- 0.0058 mW
+Energy : 108.4196 +/- 2.4166 pJ/flit
+Energy savings: 0.00%
+
+V3
+Power  : 0.4680 +/- 0.0082 mW
+Energy : 14.7510 +/- 0.1193 pJ/flit
+Energy savings: 86.39%
+
+G01
+Power  : 0.3300 +/- 0.0082 mW
+Energy : 10.4002 +/- 0.0670 pJ/flit
+Energy savings: 90.40%
+
+G02
+Power  : 0.3323 +/- 0.0086 mW
+Energy : 10.4735 +/- 0.0614 pJ/flit
+Energy savings: 90.34%
+
+STATISTICAL ANALYSIS COMPLETED

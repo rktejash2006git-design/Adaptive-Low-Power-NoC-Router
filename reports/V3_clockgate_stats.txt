@@ -1,0 +1,24 @@
+
+10. Printing statistics.
+
+=== noc_router_v2 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     3177 wires
+    21180 wire bits
+      233 public wires
+     3266 public wire bits
+        8 ports
+      342 port bits
+     9986 cells
+     1380   $_AND_
+       95   $_DFFE_PN0P_
+     1280   $_DFF_P_
+     3325   $_MUX_
+      500   $_NOT_
+     1715   $_OR_
+     1635   $_XOR_
+       16   $scopeinfo
+       40   sky130_fd_sc_hd__dlclkp_1
+

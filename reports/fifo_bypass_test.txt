@@ -1,0 +1,14 @@
+VCD info: dumpfile waveforms/fifo_bypass.vcd opened for output.
+PASS: Direct bypass
+PASS: No storage access on bypass
+PASS: Backpressure fallback
+PASS: Output data stability
+PASS: Buffered data drained
+PASS: FIFO full
+PASS: Overflow protection
+PASS: FIFO ordering
+PASS: FIFO empty
+============================
+ALL BYPASS FIFO TESTS PASSED
+============================
+tb/tb_fifo_bypass.v:168: $finish called at 580000 (1ps)

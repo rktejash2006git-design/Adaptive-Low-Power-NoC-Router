@@ -1,0 +1,17 @@
+
+8. Printing statistics.
+
+=== noc_crossbar ===
+
+   Number of wires:               1285
+   Number of wire bits:           1689
+   Number of public wires:           5
+   Number of public wire bits:     409
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1440
+     $_AND_                        160
+     $_MUX_                        640
+     $_OR_                         640
+

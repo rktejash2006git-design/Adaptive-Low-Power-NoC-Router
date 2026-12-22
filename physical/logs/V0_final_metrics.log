@@ -1,0 +1,27 @@
+OpenROAD 26Q2-1164-g08f67ee5ec 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+================================
+V0 FINAL PHYSICAL METRICS
+================================
+Total instances: 19346
+Functional and support instances: 4839
+Physical-only instances: 14507
+ICG cells: 0
+Total cell area: 143481.3600 um2
+Functional and support cell area: 64126.5024 um2
+Physical-only cell area: 79354.8576 um2
+================================
+FINAL ROUTING WIRELENGTH
+================================
+[INFO GRT-0279] Detailed route wire length by layer:
+Layer    Wire length  Percentage
+--------------------------------
+met1    83779.43um    33%
+met2    99639.02um    39%
+met3    61154.36um    24%
+met4     6693.20um     2%
+--------------------------------
+V0 FINAL PHYSICAL METRICS COMPLETED

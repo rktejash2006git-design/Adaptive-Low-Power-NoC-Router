@@ -1,0 +1,36 @@
+
+# Read all RTL modules
+read_verilog -sv rtl/noc_fifo.v
+read_verilog -sv rtl/xy_router.v
+read_verilog -sv rtl/rr_arbiter.v
+read_verilog -sv rtl/noc_crossbar.v
+read_verilog -sv rtl/noc_router.v
+
+# Set top-level module
+hierarchy -check -top noc_router
+
+# Convert RTL processes
+proc
+opt
+
+# Generate hierarchical RTL schematic
+show -format dot -prefix synthesis/router_rtl noc_router
+
+# Perform logic synthesis
+synth -top noc_router
+
+# Flatten the complete architecture
+flatten
+opt
+
+# Check hardware consistency
+check -assert
+
+# Save baseline statistics
+tee -o reports/router_baseline_stats.txt stat
+
+# Export synthesized netlist
+write_verilog -noattr synthesis/router_netlist.v
+
+# Export JSON netlist
+write_json synthesis/router_netlist.json

@@ -1,0 +1,26 @@
+
+8. Printing statistics.
+
+=== noc_fifo ===
+
+   Number of wires:                264
+   Number of wire bits:            587
+   Number of public wires:          24
+   Number of public wire bits:     344
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                547
+     $_ANDNOT_                      20
+     $_AND_                          5
+     $_DFFE_PN0P_                   10
+     $_DFFE_PP_                    256
+     $_MUX_                        224
+     $_NAND_                         4
+     $_NOR_                          1
+     $_NOT_                          4
+     $_ORNOT_                        3
+     $_OR_                           9
+     $_XNOR_                         3
+     $_XOR_                          8
+

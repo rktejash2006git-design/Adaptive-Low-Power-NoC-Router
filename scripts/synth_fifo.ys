@@ -1,0 +1,60 @@
+
+# Read Verilog RTL
+read_verilog -sv rtl/noc_fifo.v
+
+# Set top-level module
+hierarchy -check -top noc_fifo
+
+# Generate RTL architecture
+proc
+opt
+show -format dot -prefix synthesis/fifo_rtl
+
+# Logic synthesis
+synth -top noc_fifo
+
+# Check design
+check
+
+# Generate statistics
+tee -o reports/fifo_baseline_stats.txt stat
+
+# Export synthesized netlist
+write_verilog -noattr synthesis/fifo_netlist.v
+
+# Export JSON netlist
+write_json synthesis/fifo_netlist.json
+
+# Generate gate-level schematic
+show -format dot -prefix synthesis/fifo_gates
+
+# Read RTL design
+read_verilog -sv rtl/noc_fifo.v
+
+# Check hierarchy
+hierarchy -check -top noc_fifo
+
+# Convert RTL processes
+proc
+opt
+
+# Generate RTL schematic
+show -format dot -prefix synthesis/fifo_rtl
+
+# Perform logic synthesis
+synth -top noc_fifo
+
+# Check synthesized design
+check
+
+# Save synthesis statistics
+tee -o reports/fifo_baseline_stats.txt stat
+
+# Export gate-level netlist
+write_verilog -noattr synthesis/fifo_netlist.v
+
+# Export JSON netlist
+write_json synthesis/fifo_netlist.json
+
+# Generate gate-level schematic
+show -format dot -prefix synthesis/fifo_gates

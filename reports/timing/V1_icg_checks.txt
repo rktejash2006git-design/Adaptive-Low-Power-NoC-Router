@@ -1,0 +1,83 @@
+OpenSTA 3.1.0  Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+================================
+ICG ENABLE PIN COVERAGE
+================================
+Gate pins found: 40
+================================
+ICG SETUP PATHS
+================================
+Startpoint: in_valid[3] (input port clocked by clk)
+Endpoint: _5476_ (rising clock gating-check end-point clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   2.00    2.00 ^ input external delay
+   0.00    2.00 ^ in_valid[3] (in)
+   0.30    2.30 ^ _5453_/X (sky130_fd_sc_hd__and2_0)
+   0.15    2.45 v _2770_/Y (sky130_fd_sc_hd__nand2_1)
+   0.15    2.60 ^ _2772_/Y (sky130_fd_sc_hd__nor4_1)
+   0.00    2.60 ^ _5476_/GATE (sky130_fd_sc_hd__dlclkp_1)
+           2.60   data arrival time
+
+  20.00   20.00   clock clk (rise edge)
+   0.00   20.00   clock network delay (ideal)
+  -0.10   19.90   clock uncertainty
+   0.00   19.90   clock reconvergence pessimism
+          19.90 ^ _5476_/CLK (sky130_fd_sc_hd__dlclkp_1)
+  -0.14   19.76   library setup time
+          19.76   data required time
+---------------------------------------------------------
+          19.76   data required time
+          -2.60   data arrival time
+---------------------------------------------------------
+          17.16   slack (MET)
+
+
+================================
+ICG HOLD PATHS
+================================
+Startpoint: _5559_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _5492_ (rising clock gating-check end-point clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _5559_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.37    0.37 ^ _5559_/Q (sky130_fd_sc_hd__dfrtp_1)
+   0.06    0.43 v _2802_/Y (sky130_fd_sc_hd__nor4_1)
+   0.00    0.43 v _5492_/GATE (sky130_fd_sc_hd__dlclkp_1)
+           0.43   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.10    0.10   clock uncertainty
+   0.00    0.10   clock reconvergence pessimism
+           0.10 ^ _5492_/CLK (sky130_fd_sc_hd__dlclkp_1)
+  -0.13   -0.03   library hold time
+          -0.03   data required time
+---------------------------------------------------------
+          -0.03   data required time
+          -0.43   data arrival time
+---------------------------------------------------------
+           0.46   slack (MET)
+
+
+================================
+CLOCK GATING CHECKS
+================================
+Group                                  Slack
+--------------------------------------------
+No paths found.
+

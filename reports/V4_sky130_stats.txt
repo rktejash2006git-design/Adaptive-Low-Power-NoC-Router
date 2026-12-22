@@ -1,0 +1,95 @@
+
+15. Printing statistics.
+
+=== noc_router_v4 ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     3097        - wires
+     5457        - wire bits
+      161        - public wires
+     2521        - public wire bits
+        8        - ports
+      342        - port bits
+     4522  49578.8 cells
+       21        -   $scopeinfo
+        1    8.758   sky130_fd_sc_hd__a2111oi_0
+        6    52.55   sky130_fd_sc_hd__a211o_1
+       20  150.144   sky130_fd_sc_hd__a211oi_1
+        5   50.048   sky130_fd_sc_hd__a21bo_1
+        7    52.55   sky130_fd_sc_hd__a21boi_0
+       15  112.608   sky130_fd_sc_hd__a21o_1
+      276 1.38E+03   sky130_fd_sc_hd__a21oi_1
+       23  230.221   sky130_fd_sc_hd__a221o_1
+      188 1.65E+03   sky130_fd_sc_hd__a221oi_1
+      128 1.28E+03   sky130_fd_sc_hd__a222oi_1
+       55  481.712   sky130_fd_sc_hd__a22o_1
+      137 1.03E+03   sky130_fd_sc_hd__a22oi_1
+        2   17.517   sky130_fd_sc_hd__a2bb2oi_1
+        4   35.034   sky130_fd_sc_hd__a311oi_1
+        5   43.792   sky130_fd_sc_hd__a31o_1
+       14   87.584   sky130_fd_sc_hd__a31oi_1
+        3   30.029   sky130_fd_sc_hd__a32o_1
+        4   35.034   sky130_fd_sc_hd__a32oi_1
+        2   20.019   sky130_fd_sc_hd__a41o_1
+       11   96.342   sky130_fd_sc_hd__a41oi_1
+       36  225.216   sky130_fd_sc_hd__and2_0
+        7   43.792   sky130_fd_sc_hd__and3_1
+        2   17.517   sky130_fd_sc_hd__and3b_1
+        1    10.01   sky130_fd_sc_hd__and4b_1
+      103  386.621   sky130_fd_sc_hd__clkinv_1
+      115  2877.76   sky130_fd_sc_hd__dfrtp_1
+     1280 2.56E+04   sky130_fd_sc_hd__dfxtp_1
+       40  700.672   sky130_fd_sc_hd__dlclkp_1
+       18  112.608   sky130_fd_sc_hd__lpflow_inputiso1p_1
+       29  181.424   sky130_fd_sc_hd__lpflow_isobufsrc_1
+        4   40.038   sky130_fd_sc_hd__maj3_1
+       35  394.128   sky130_fd_sc_hd__mux2_1
+      252 2.52E+03   sky130_fd_sc_hd__mux2i_1
+       51 1.15E+03   sky130_fd_sc_hd__mux4_2
+      499 1.87E+03   sky130_fd_sc_hd__nand2_1
+       30   187.68   sky130_fd_sc_hd__nand2b_1
+       88  440.422   sky130_fd_sc_hd__nand3_1
+        5   37.536   sky130_fd_sc_hd__nand3b_1
+       17  106.352   sky130_fd_sc_hd__nand4_1
+        2   17.517   sky130_fd_sc_hd__nand4b_1
+        1   11.261   sky130_fd_sc_hd__nand4bb_1
+      196  735.706   sky130_fd_sc_hd__nor2_1
+        1    6.256   sky130_fd_sc_hd__nor2b_1
+       40  200.192   sky130_fd_sc_hd__nor3_1
+       13   97.594   sky130_fd_sc_hd__nor3b_1
+       19  118.864   sky130_fd_sc_hd__nor4_1
+        9   78.826   sky130_fd_sc_hd__nor4b_1
+        1    10.01   sky130_fd_sc_hd__nor4bb_1
+        8   70.067   sky130_fd_sc_hd__o2111ai_1
+        4   40.038   sky130_fd_sc_hd__o211a_1
+      109  818.285   sky130_fd_sc_hd__o211ai_1
+       13   97.594   sky130_fd_sc_hd__o21a_1
+      360  1.8E+03   sky130_fd_sc_hd__o21ai_0
+        6   45.043   sky130_fd_sc_hd__o21bai_1
+        2   22.522   sky130_fd_sc_hd__o221a_1
+       15  131.376   sky130_fd_sc_hd__o221ai_1
+        5   43.792   sky130_fd_sc_hd__o22a_1
+       19  118.864   sky130_fd_sc_hd__o22ai_1
+        2   17.517   sky130_fd_sc_hd__o2bb2ai_1
+        2   20.019   sky130_fd_sc_hd__o311a_1
+        6    52.55   sky130_fd_sc_hd__o311ai_0
+       14  122.618   sky130_fd_sc_hd__o31a_1
+       40  300.288   sky130_fd_sc_hd__o31ai_1
+        1    10.01   sky130_fd_sc_hd__o32a_1
+        1    8.758   sky130_fd_sc_hd__o32ai_1
+        1   11.261   sky130_fd_sc_hd__o41a_1
+        6    52.55   sky130_fd_sc_hd__o41ai_1
+        7   43.792   sky130_fd_sc_hd__or3_1
+        1    8.758   sky130_fd_sc_hd__or3b_1
+        2   15.014   sky130_fd_sc_hd__or4_1
+        3   30.029   sky130_fd_sc_hd__or4b_1
+       48  420.403   sky130_fd_sc_hd__xnor2_1
+       26  227.718   sky130_fd_sc_hd__xor2_1
+
+   Area for cell type $scopeinfo is unknown!
+
+   Chip area for module '\noc_router_v4': 49578.800000
+     of which used for sequential elements: 28502.336000 (57.49%)
+

@@ -1,0 +1,22 @@
+OpenSTA 3.1.0  Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Annotated 17157 pin activities.
+ACTIVITY ANNOTATION COVERAGE
+vcd         17157
+unannotated     0
+POWER ANALYSIS: V5 - 25% TRAFFIC
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             1.45e-04   1.90e-05   1.18e-08   1.64e-04  35.1%
+Combinational          1.00e-04   1.28e-04   6.64e-09   2.28e-04  49.0%
+Clock                  6.98e-05   4.24e-06   5.56e-10   7.40e-05  15.9%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  3.14e-04   1.51e-04   1.90e-08   4.66e-04 100.0%
+                          67.5%      32.5%       0.0%

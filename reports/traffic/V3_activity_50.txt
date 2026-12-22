@@ -1,0 +1,73 @@
+=============================================
+ADAPTIVE BYPASS ACTIVITY REPORT
+=============================================
+
+PORT: tb_router_traffic.dut.INPUT_PORT[0].fifo_inst
+Cycles                  : 10103
+Attempts                : 123
+Successful              : 64
+Failed                  : 59
+FIFO writes             : 3943
+FIFO reads              : 3943
+Disabled cycles         : 0
+Suppressed attempts     : 0
+Unknown samples         : 0
+
+PORT: tb_router_traffic.dut.INPUT_PORT[1].fifo_inst
+Cycles                  : 10103
+Attempts                : 83
+Successful              : 48
+Failed                  : 35
+FIFO writes             : 3909
+FIFO reads              : 3909
+Disabled cycles         : 0
+Suppressed attempts     : 0
+Unknown samples         : 0
+
+PORT: tb_router_traffic.dut.INPUT_PORT[2].fifo_inst
+Cycles                  : 10103
+Attempts                : 114
+Successful              : 61
+Failed                  : 53
+FIFO writes             : 3882
+FIFO reads              : 3882
+Disabled cycles         : 0
+Suppressed attempts     : 0
+Unknown samples         : 0
+
+PORT: tb_router_traffic.dut.INPUT_PORT[3].fifo_inst
+Cycles                  : 10103
+Attempts                : 94
+Successful              : 54
+Failed                  : 40
+FIFO writes             : 3909
+FIFO reads              : 3909
+Disabled cycles         : 0
+Suppressed attempts     : 0
+Unknown samples         : 0
+
+PORT: tb_router_traffic.dut.INPUT_PORT[4].fifo_inst
+Cycles                  : 10103
+Attempts                : 85
+Successful              : 42
+Failed                  : 43
+FIFO writes             : 3953
+FIFO reads              : 3953
+Disabled cycles         : 0
+Suppressed attempts     : 0
+Unknown samples         : 0
+
+=============================================
+TOTAL ROUTER ACTIVITY
+=============================================
+Cycles                  : 50515
+Attempts                : 499
+Successful              : 269
+Failed                  : 230
+FIFO writes             : 19596
+FIFO reads              : 19596
+Disabled cycles         : 0
+Suppressed attempts     : 0
+Unknown samples         : 0
+Bypass success rate     : 53.91%
+=============================================

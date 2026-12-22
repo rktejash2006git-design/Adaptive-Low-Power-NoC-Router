@@ -1,0 +1,33 @@
+OpenROAD 26Q2-1164-g08f67ee5ec 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 2 thread(s).
+================================
+POST-LAYOUT VCD ANNOTATION
+================================
+Annotated 18225 pin activities.
+vcd         18225
+unannotated     0
+================================
+G01 POST-LAYOUT POWER ANALYSIS
+================================
+Group                    Internal    Switching      Leakage        Total
+                            Power        Power        Power        Power (Watts)
+------------------------------------------------------------------------
+Sequential           6.159212e-05 1.239248e-05 1.164508e-08 7.399623e-05  12.4%
+Combinational        7.568277e-05 1.584531e-04 6.997594e-09 2.341429e-04  39.2%
+Clock                1.690307e-04 1.201825e-04 2.483546e-09 2.892157e-04  48.4%
+Macro                0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+Pad                  0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00   0.0%
+------------------------------------------------------------------------
+Total                3.063057e-04 2.910284e-04 2.112642e-08 5.973551e-04 100.0%
+                            51.3%        48.7%         0.0%
+================================
+FINAL TIMING VERIFICATION
+================================
+worst slack max 8.50
+worst slack min 0.38
+tns max 0.00
+tns min 0.00
+G01 POST-LAYOUT POWER ANALYSIS COMPLETED

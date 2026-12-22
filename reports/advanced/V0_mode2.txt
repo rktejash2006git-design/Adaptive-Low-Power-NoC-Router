@@ -1,0 +1,21 @@
+VCD info: dumpfile waveforms/advanced/V0_mode2.vcd opened for output.
+================================
+ADVANCED NOC TEST RESULTS
+================================
+Traffic mode       : 2
+Injection rate     : 25%
+Backpressure       : 20%
+Seed               : 12345
+Injection cycles   : 2000
+Total cycles       : 2002
+Flits offered      : 1271
+Flits sent         : 1271
+Flits received     : 1271
+Injection throughput: 0.6345 flits/cycle
+Average accepted latency: 2.5932 cycles
+Average offered latency : 2.5932 cycles
+Maximum accepted latency: 16 cycles
+Maximum offered latency : 16 cycles
+ALL ADVANCED TESTS PASSED
+================================
+tb/tb_router_advanced.sv:372: $finish called at 40150000 (1ps)

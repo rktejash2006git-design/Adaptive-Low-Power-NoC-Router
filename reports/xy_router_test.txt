@@ -1,0 +1,22 @@
+VCD info: dumpfile waveforms/xy_router.vcd opened for output.
+PASS: Destination (0,0), Port=3
+PASS: Destination (0,1), Port=3
+PASS: Destination (0,2), Port=3
+PASS: Destination (0,3), Port=3
+PASS: Destination (1,0), Port=0
+PASS: Destination (1,1), Port=4
+PASS: Destination (1,2), Port=1
+PASS: Destination (1,3), Port=1
+PASS: Destination (2,0), Port=2
+PASS: Destination (2,1), Port=2
+PASS: Destination (2,2), Port=2
+PASS: Destination (2,3), Port=2
+PASS: Destination (3,0), Port=2
+PASS: Destination (3,1), Port=2
+PASS: Destination (3,2), Port=2
+PASS: Destination (3,3), Port=2
+==========================
+XY ROUTING TEST RESULTS
+Passed: 16 / 16
+==========================
+tb/tb_xy_router.v:71: $finish called at 160000 (1ps)

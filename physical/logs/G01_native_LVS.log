@@ -1,0 +1,2263 @@
+Netgen 1.5.337 compiled on Mon Dec 21 19:12:25 UTC 2026
+Warning: netgen command 'global' use fully-qualified name '::netgen::global'
+Warning: netgen command 'format' use fully-qualified name '::netgen::format'
+Reading netlist file physical/extracted/G01/G01_extracted.spice for physical/extracted/G01/G01_extracted.spice noc_router_v2
+Call to undefined subcircuit sky130_fd_pr__nfet_01v8
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__pfet_01v8_hvt
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__special_nfet_01v8
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__diode_pw2nd_05v5
+Creating placeholder cell definition.
+Reading netlist file physical/lvs/G01_native_reference.spice for physical/lvs/G01_native_reference.spice noc_router_v2
+Call to undefined subcircuit sky130_fd_pr__pfet_01v8_hvt
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__nfet_01v8
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__special_nfet_01v8
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__diode_pw2nd_05v5
+Creating placeholder cell definition.
+
+Reading setup file /home/tejash/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/netgen/sky130A_setup.tcl
+
+Model sky130_fd_pr__nfet_01v8 pin 1 == 3
+No property mult found for device sky130_fd_pr__nfet_01v8
+No property sa found for device sky130_fd_pr__nfet_01v8
+No property sb found for device sky130_fd_pr__nfet_01v8
+No property sd found for device sky130_fd_pr__nfet_01v8
+No property nf found for device sky130_fd_pr__nfet_01v8
+No property nrd found for device sky130_fd_pr__nfet_01v8
+No property nrs found for device sky130_fd_pr__nfet_01v8
+No property area found for device sky130_fd_pr__nfet_01v8
+No property perim found for device sky130_fd_pr__nfet_01v8
+No property topography found for device sky130_fd_pr__nfet_01v8
+Model sky130_fd_pr__nfet_01v8 pin 1 == 3
+No property as found for device sky130_fd_pr__nfet_01v8
+No property ad found for device sky130_fd_pr__nfet_01v8
+No property ps found for device sky130_fd_pr__nfet_01v8
+No property pd found for device sky130_fd_pr__nfet_01v8
+No property mult found for device sky130_fd_pr__nfet_01v8
+No property sa found for device sky130_fd_pr__nfet_01v8
+No property sb found for device sky130_fd_pr__nfet_01v8
+No property sd found for device sky130_fd_pr__nfet_01v8
+No property nf found for device sky130_fd_pr__nfet_01v8
+No property nrd found for device sky130_fd_pr__nfet_01v8
+No property nrs found for device sky130_fd_pr__nfet_01v8
+No property area found for device sky130_fd_pr__nfet_01v8
+No property perim found for device sky130_fd_pr__nfet_01v8
+No property topography found for device sky130_fd_pr__nfet_01v8
+Model sky130_fd_pr__pfet_01v8_hvt pin 1 == 3
+No property mult found for device sky130_fd_pr__pfet_01v8_hvt
+No property sa found for device sky130_fd_pr__pfet_01v8_hvt
+No property sb found for device sky130_fd_pr__pfet_01v8_hvt
+No property sd found for device sky130_fd_pr__pfet_01v8_hvt
+No property nf found for device sky130_fd_pr__pfet_01v8_hvt
+No property nrd found for device sky130_fd_pr__pfet_01v8_hvt
+No property nrs found for device sky130_fd_pr__pfet_01v8_hvt
+No property area found for device sky130_fd_pr__pfet_01v8_hvt
+No property perim found for device sky130_fd_pr__pfet_01v8_hvt
+No property topography found for device sky130_fd_pr__pfet_01v8_hvt
+Model sky130_fd_pr__pfet_01v8_hvt pin 1 == 3
+No property as found for device sky130_fd_pr__pfet_01v8_hvt
+No property ad found for device sky130_fd_pr__pfet_01v8_hvt
+No property ps found for device sky130_fd_pr__pfet_01v8_hvt
+No property pd found for device sky130_fd_pr__pfet_01v8_hvt
+No property mult found for device sky130_fd_pr__pfet_01v8_hvt
+No property sa found for device sky130_fd_pr__pfet_01v8_hvt
+No property sb found for device sky130_fd_pr__pfet_01v8_hvt
+No property sd found for device sky130_fd_pr__pfet_01v8_hvt
+No property nf found for device sky130_fd_pr__pfet_01v8_hvt
+No property nrd found for device sky130_fd_pr__pfet_01v8_hvt
+No property nrs found for device sky130_fd_pr__pfet_01v8_hvt
+No property area found for device sky130_fd_pr__pfet_01v8_hvt
+No property perim found for device sky130_fd_pr__pfet_01v8_hvt
+No property topography found for device sky130_fd_pr__pfet_01v8_hvt
+Model sky130_fd_pr__special_nfet_01v8 pin 1 == 3
+No property mult found for device sky130_fd_pr__special_nfet_01v8
+No property sa found for device sky130_fd_pr__special_nfet_01v8
+No property sb found for device sky130_fd_pr__special_nfet_01v8
+No property sd found for device sky130_fd_pr__special_nfet_01v8
+No property nf found for device sky130_fd_pr__special_nfet_01v8
+No property nrd found for device sky130_fd_pr__special_nfet_01v8
+No property nrs found for device sky130_fd_pr__special_nfet_01v8
+No property area found for device sky130_fd_pr__special_nfet_01v8
+No property perim found for device sky130_fd_pr__special_nfet_01v8
+No property topography found for device sky130_fd_pr__special_nfet_01v8
+Model sky130_fd_pr__special_nfet_01v8 pin 1 == 3
+No property as found for device sky130_fd_pr__special_nfet_01v8
+No property ad found for device sky130_fd_pr__special_nfet_01v8
+No property ps found for device sky130_fd_pr__special_nfet_01v8
+No property pd found for device sky130_fd_pr__special_nfet_01v8
+No property mult found for device sky130_fd_pr__special_nfet_01v8
+No property sa found for device sky130_fd_pr__special_nfet_01v8
+No property sb found for device sky130_fd_pr__special_nfet_01v8
+No property sd found for device sky130_fd_pr__special_nfet_01v8
+No property nf found for device sky130_fd_pr__special_nfet_01v8
+No property nrd found for device sky130_fd_pr__special_nfet_01v8
+No property nrs found for device sky130_fd_pr__special_nfet_01v8
+No property area found for device sky130_fd_pr__special_nfet_01v8
+No property perim found for device sky130_fd_pr__special_nfet_01v8
+No property topography found for device sky130_fd_pr__special_nfet_01v8
+No property value found for device sky130_fd_pr__diode_pw2nd_05v5
+No property mult found for device sky130_fd_pr__diode_pw2nd_05v5
+No property value found for device sky130_fd_pr__diode_pw2nd_05v5
+No property mult found for device sky130_fd_pr__diode_pw2nd_05v5
+Comparison output logged to file physical/lvs/G01_native_LVS_report.txt
+Logging to file "physical/lvs/G01_native_LVS_report.txt" enabled
+Circuit sky130_fd_pr__nfet_01v8 contains no devices.
+Circuit sky130_fd_pr__pfet_01v8_hvt contains no devices.
+Circuit sky130_fd_pr__special_nfet_01v8 contains no devices.
+Circuit sky130_fd_pr__diode_pw2nd_05v5 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a221oi_1'
+Circuit sky130_fd_sc_hd__a221oi_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 14 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a221oi_1'
+Circuit sky130_fd_sc_hd__a221oi_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 14 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 14 nets,    Circuit 2 contains 14 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nor4_2'
+Circuit sky130_fd_sc_hd__nor4_2 contains 16 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   8
+  Class: sky130_fd_pr__nfet_01v8 instances:   8
+Circuit contains 12 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nor4_2'
+Circuit sky130_fd_sc_hd__nor4_2 contains 16 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   8
+  Class: sky130_fd_pr__nfet_01v8 instances:   8
+Circuit contains 12 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nor4_2'
+Circuit sky130_fd_sc_hd__nor4_2 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 12 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nor4_2'
+Circuit sky130_fd_sc_hd__nor4_2 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 12 nets.
+
+Circuit 1 contains 8 devices, Circuit 2 contains 8 devices.
+Circuit 1 contains 12 nets,    Circuit 2 contains 12 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__clkbuf_1'
+Circuit sky130_fd_sc_hd__clkbuf_1 contains 4 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   2
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+Circuit contains 7 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__clkbuf_1'
+Circuit sky130_fd_sc_hd__clkbuf_1 contains 4 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   2
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+Circuit contains 7 nets.
+
+Circuit 1 contains 4 devices, Circuit 2 contains 4 devices.
+Circuit 1 contains 7 nets,    Circuit 2 contains 7 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a221o_1'
+Circuit sky130_fd_sc_hd__a221o_1 contains 12 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+Circuit contains 15 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a221o_1'
+Circuit sky130_fd_sc_hd__a221o_1 contains 12 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+Circuit contains 15 nets.
+
+Circuit 1 contains 12 devices, Circuit 2 contains 12 devices.
+Circuit 1 contains 15 nets,    Circuit 2 contains 15 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o21ai_0'
+Circuit sky130_fd_sc_hd__o21ai_0 contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 10 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o21ai_0'
+Circuit sky130_fd_sc_hd__o21ai_0 contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 10 nets.
+
+Circuit 1 contains 6 devices, Circuit 2 contains 6 devices.
+Circuit 1 contains 10 nets,    Circuit 2 contains 10 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nor2_1'
+Circuit sky130_fd_sc_hd__nor2_1 contains 4 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   2
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+Circuit contains 8 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nor2_1'
+Circuit sky130_fd_sc_hd__nor2_1 contains 4 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   2
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+Circuit contains 8 nets.
+
+Circuit 1 contains 4 devices, Circuit 2 contains 4 devices.
+Circuit 1 contains 8 nets,    Circuit 2 contains 8 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__clkinv_1'
+Circuit sky130_fd_sc_hd__clkinv_1 contains 3 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   2
+  Class: sky130_fd_pr__nfet_01v8 instances:   1
+Circuit contains 6 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__clkinv_1'
+Circuit sky130_fd_sc_hd__clkinv_1 contains 3 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   2
+  Class: sky130_fd_pr__nfet_01v8 instances:   1
+Circuit contains 6 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__clkinv_1'
+Circuit sky130_fd_sc_hd__clkinv_1 contains 2 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   1
+  Class: sky130_fd_pr__nfet_01v8 instances:   1
+Circuit contains 6 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__clkinv_1'
+Circuit sky130_fd_sc_hd__clkinv_1 contains 2 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   1
+  Class: sky130_fd_pr__nfet_01v8 instances:   1
+Circuit contains 6 nets.
+
+Circuit 1 contains 2 devices, Circuit 2 contains 2 devices.
+Circuit 1 contains 6 nets,    Circuit 2 contains 6 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a22oi_1'
+Circuit sky130_fd_sc_hd__a22oi_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 12 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a22oi_1'
+Circuit sky130_fd_sc_hd__a22oi_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 12 nets.
+
+Circuit 1 contains 8 devices, Circuit 2 contains 8 devices.
+Circuit 1 contains 12 nets,    Circuit 2 contains 12 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__dfxtp_1'
+Circuit sky130_fd_sc_hd__dfxtp_1 contains 24 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  12
+  Class: sky130_fd_pr__nfet_01v8 instances:   8
+  Class: sky130_fd_pr__special_nfet_01v8 instances:   4
+Circuit contains 18 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__dfxtp_1'
+Circuit sky130_fd_sc_hd__dfxtp_1 contains 24 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  12
+  Class: sky130_fd_pr__nfet_01v8 instances:   8
+  Class: sky130_fd_pr__special_nfet_01v8 instances:   4
+Circuit contains 18 nets.
+
+Circuit 1 contains 24 devices, Circuit 2 contains 24 devices.
+Circuit 1 contains 18 nets,    Circuit 2 contains 18 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a32o_1'
+Circuit sky130_fd_sc_hd__a32o_1 contains 12 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+Circuit contains 15 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a32o_1'
+Circuit sky130_fd_sc_hd__a32o_1 contains 12 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+Circuit contains 15 nets.
+
+Circuit 1 contains 12 devices, Circuit 2 contains 12 devices.
+Circuit 1 contains 15 nets,    Circuit 2 contains 15 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__clkbuf_4'
+Circuit sky130_fd_sc_hd__clkbuf_4 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 7 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__clkbuf_4'
+Circuit sky130_fd_sc_hd__clkbuf_4 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 7 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__clkbuf_4'
+Circuit sky130_fd_sc_hd__clkbuf_4 contains 4 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   2
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+Circuit contains 7 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__clkbuf_4'
+Circuit sky130_fd_sc_hd__clkbuf_4 contains 4 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   2
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+Circuit contains 7 nets.
+
+Circuit 1 contains 4 devices, Circuit 2 contains 4 devices.
+Circuit 1 contains 7 nets,    Circuit 2 contains 7 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__mux4_2'
+Circuit sky130_fd_sc_hd__mux4_2 contains 28 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  14
+  Class: sky130_fd_pr__nfet_01v8 instances:  10
+  Class: sky130_fd_pr__special_nfet_01v8 instances:   4
+Circuit contains 24 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__mux4_2'
+Circuit sky130_fd_sc_hd__mux4_2 contains 28 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  14
+  Class: sky130_fd_pr__nfet_01v8 instances:  10
+  Class: sky130_fd_pr__special_nfet_01v8 instances:   4
+Circuit contains 24 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__mux4_2'
+Circuit sky130_fd_sc_hd__mux4_2 contains 26 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  13
+  Class: sky130_fd_pr__nfet_01v8 instances:   9
+  Class: sky130_fd_pr__special_nfet_01v8 instances:   4
+Circuit contains 24 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__mux4_2'
+Circuit sky130_fd_sc_hd__mux4_2 contains 26 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  13
+  Class: sky130_fd_pr__nfet_01v8 instances:   9
+  Class: sky130_fd_pr__special_nfet_01v8 instances:   4
+Circuit contains 24 nets.
+
+Circuit 1 contains 26 devices, Circuit 2 contains 26 devices.
+Circuit 1 contains 24 nets,    Circuit 2 contains 24 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__mux2i_1'
+Circuit sky130_fd_sc_hd__mux2i_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 13 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__mux2i_1'
+Circuit sky130_fd_sc_hd__mux2i_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 13 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 13 nets,    Circuit 2 contains 13 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o31ai_2'
+Circuit sky130_fd_sc_hd__o31ai_2 contains 16 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   8
+  Class: sky130_fd_pr__nfet_01v8 instances:   8
+Circuit contains 12 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o31ai_2'
+Circuit sky130_fd_sc_hd__o31ai_2 contains 16 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   8
+  Class: sky130_fd_pr__nfet_01v8 instances:   8
+Circuit contains 12 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o31ai_2'
+Circuit sky130_fd_sc_hd__o31ai_2 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 12 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o31ai_2'
+Circuit sky130_fd_sc_hd__o31ai_2 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 12 nets.
+
+Circuit 1 contains 8 devices, Circuit 2 contains 8 devices.
+Circuit 1 contains 12 nets,    Circuit 2 contains 12 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a31oi_1'
+Circuit sky130_fd_sc_hd__a31oi_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 12 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a31oi_1'
+Circuit sky130_fd_sc_hd__a31oi_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 12 nets.
+
+Circuit 1 contains 8 devices, Circuit 2 contains 8 devices.
+Circuit 1 contains 12 nets,    Circuit 2 contains 12 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a211o_1'
+Circuit sky130_fd_sc_hd__a211o_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 13 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a211o_1'
+Circuit sky130_fd_sc_hd__a211o_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 13 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 13 nets,    Circuit 2 contains 13 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nand3_1'
+Circuit sky130_fd_sc_hd__nand3_1 contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 10 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nand3_1'
+Circuit sky130_fd_sc_hd__nand3_1 contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 10 nets.
+
+Circuit 1 contains 6 devices, Circuit 2 contains 6 devices.
+Circuit 1 contains 10 nets,    Circuit 2 contains 10 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o21bai_1'
+Circuit sky130_fd_sc_hd__o21bai_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 11 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o21bai_1'
+Circuit sky130_fd_sc_hd__o21bai_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 11 nets.
+
+Circuit 1 contains 8 devices, Circuit 2 contains 8 devices.
+Circuit 1 contains 11 nets,    Circuit 2 contains 11 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nand2_1'
+Circuit sky130_fd_sc_hd__nand2_1 contains 4 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   2
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+Circuit contains 8 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nand2_1'
+Circuit sky130_fd_sc_hd__nand2_1 contains 4 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   2
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+Circuit contains 8 nets.
+
+Circuit 1 contains 4 devices, Circuit 2 contains 4 devices.
+Circuit 1 contains 8 nets,    Circuit 2 contains 8 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o31ai_1'
+Circuit sky130_fd_sc_hd__o31ai_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 12 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o31ai_1'
+Circuit sky130_fd_sc_hd__o31ai_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 12 nets.
+
+Circuit 1 contains 8 devices, Circuit 2 contains 8 devices.
+Circuit 1 contains 12 nets,    Circuit 2 contains 12 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__or3_1'
+Circuit sky130_fd_sc_hd__or3_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 11 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__or3_1'
+Circuit sky130_fd_sc_hd__or3_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 11 nets.
+
+Circuit 1 contains 8 devices, Circuit 2 contains 8 devices.
+Circuit 1 contains 11 nets,    Circuit 2 contains 11 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a21oi_1'
+Circuit sky130_fd_sc_hd__a21oi_1 contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 10 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a21oi_1'
+Circuit sky130_fd_sc_hd__a21oi_1 contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 10 nets.
+
+Circuit 1 contains 6 devices, Circuit 2 contains 6 devices.
+Circuit 1 contains 10 nets,    Circuit 2 contains 10 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__lpflow_inputiso1p_1'
+Circuit sky130_fd_sc_hd__lpflow_inputiso1p_1 contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 9 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__lpflow_inputiso1p_1'
+Circuit sky130_fd_sc_hd__lpflow_inputiso1p_1 contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 9 nets.
+
+Circuit 1 contains 6 devices, Circuit 2 contains 6 devices.
+Circuit 1 contains 9 nets,    Circuit 2 contains 9 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nor3_1'
+Circuit sky130_fd_sc_hd__nor3_1 contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 10 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nor3_1'
+Circuit sky130_fd_sc_hd__nor3_1 contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 10 nets.
+
+Circuit 1 contains 6 devices, Circuit 2 contains 6 devices.
+Circuit 1 contains 10 nets,    Circuit 2 contains 10 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__bufinv_16'
+Circuit sky130_fd_sc_hd__bufinv_16 contains 50 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  25
+  Class: sky130_fd_pr__nfet_01v8 instances:  25
+Circuit contains 8 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__bufinv_16'
+Circuit sky130_fd_sc_hd__bufinv_16 contains 50 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  25
+  Class: sky130_fd_pr__nfet_01v8 instances:  25
+Circuit contains 8 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__bufinv_16'
+Circuit sky130_fd_sc_hd__bufinv_16 contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 8 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__bufinv_16'
+Circuit sky130_fd_sc_hd__bufinv_16 contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 8 nets.
+
+Circuit 1 contains 6 devices, Circuit 2 contains 6 devices.
+Circuit 1 contains 8 nets,    Circuit 2 contains 8 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__dfrtp_1'
+Circuit sky130_fd_sc_hd__dfrtp_1 contains 28 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  14
+  Class: sky130_fd_pr__nfet_01v8 instances:  10
+  Class: sky130_fd_pr__special_nfet_01v8 instances:   4
+Circuit contains 21 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__dfrtp_1'
+Circuit sky130_fd_sc_hd__dfrtp_1 contains 28 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  14
+  Class: sky130_fd_pr__nfet_01v8 instances:  10
+  Class: sky130_fd_pr__special_nfet_01v8 instances:   4
+Circuit contains 21 nets.
+
+Circuit 1 contains 28 devices, Circuit 2 contains 28 devices.
+Circuit 1 contains 21 nets,    Circuit 2 contains 21 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o311ai_0'
+Circuit sky130_fd_sc_hd__o311ai_0 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 14 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o311ai_0'
+Circuit sky130_fd_sc_hd__o311ai_0 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 14 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 14 nets,    Circuit 2 contains 14 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__diode_2'
+Circuit sky130_fd_sc_hd__diode_2 contains 1 device instances.
+  Class: sky130_fd_pr__diode_pw2nd_05v5 instances:   1
+Circuit contains 2 nets, and 3 disconnected pins.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__diode_2'
+Circuit sky130_fd_sc_hd__diode_2 contains 1 device instances.
+  Class: sky130_fd_pr__diode_pw2nd_05v5 instances:   1
+Circuit contains 2 nets, and 3 disconnected pins.
+
+Circuit 1 contains 1 devices, Circuit 2 contains 1 devices.
+Circuit 1 contains 2 nets,    Circuit 2 contains 2 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o221ai_1'
+Circuit sky130_fd_sc_hd__o221ai_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 14 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o221ai_1'
+Circuit sky130_fd_sc_hd__o221ai_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 14 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 14 nets,    Circuit 2 contains 14 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a41oi_1'
+Circuit sky130_fd_sc_hd__a41oi_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 14 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a41oi_1'
+Circuit sky130_fd_sc_hd__a41oi_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 14 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 14 nets,    Circuit 2 contains 14 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o211ai_1'
+Circuit sky130_fd_sc_hd__o211ai_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 12 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o211ai_1'
+Circuit sky130_fd_sc_hd__o211ai_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 12 nets.
+
+Circuit 1 contains 8 devices, Circuit 2 contains 8 devices.
+Circuit 1 contains 12 nets,    Circuit 2 contains 12 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o21ai_2'
+Circuit sky130_fd_sc_hd__o21ai_2 contains 12 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+Circuit contains 10 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o21ai_2'
+Circuit sky130_fd_sc_hd__o21ai_2 contains 12 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+Circuit contains 10 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o21ai_2'
+Circuit sky130_fd_sc_hd__o21ai_2 contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 10 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o21ai_2'
+Circuit sky130_fd_sc_hd__o21ai_2 contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 10 nets.
+
+Circuit 1 contains 6 devices, Circuit 2 contains 6 devices.
+Circuit 1 contains 10 nets,    Circuit 2 contains 10 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a2111oi_0'
+Circuit sky130_fd_sc_hd__a2111oi_0 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 14 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a2111oi_0'
+Circuit sky130_fd_sc_hd__a2111oi_0 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 14 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 14 nets,    Circuit 2 contains 14 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__xor2_1'
+Circuit sky130_fd_sc_hd__xor2_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 11 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__xor2_1'
+Circuit sky130_fd_sc_hd__xor2_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 11 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 11 nets,    Circuit 2 contains 11 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__mux2_1'
+Circuit sky130_fd_sc_hd__mux2_1 contains 12 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+Circuit contains 14 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__mux2_1'
+Circuit sky130_fd_sc_hd__mux2_1 contains 12 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+Circuit contains 14 nets.
+
+Circuit 1 contains 12 devices, Circuit 2 contains 12 devices.
+Circuit 1 contains 14 nets,    Circuit 2 contains 14 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__and3_1'
+Circuit sky130_fd_sc_hd__and3_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 11 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__and3_1'
+Circuit sky130_fd_sc_hd__and3_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 11 nets.
+
+Circuit 1 contains 8 devices, Circuit 2 contains 8 devices.
+Circuit 1 contains 11 nets,    Circuit 2 contains 11 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o21a_1'
+Circuit sky130_fd_sc_hd__o21a_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 11 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o21a_1'
+Circuit sky130_fd_sc_hd__o21a_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 11 nets.
+
+Circuit 1 contains 8 devices, Circuit 2 contains 8 devices.
+Circuit 1 contains 11 nets,    Circuit 2 contains 11 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a22o_1'
+Circuit sky130_fd_sc_hd__a22o_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 13 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a22o_1'
+Circuit sky130_fd_sc_hd__a22o_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 13 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 13 nets,    Circuit 2 contains 13 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__clkinvlp_4'
+Circuit sky130_fd_sc_hd__clkinvlp_4 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 8 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__clkinvlp_4'
+Circuit sky130_fd_sc_hd__clkinvlp_4 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 8 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__clkinvlp_4'
+Circuit sky130_fd_sc_hd__clkinvlp_4 contains 5 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   1
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 8 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__clkinvlp_4'
+Circuit sky130_fd_sc_hd__clkinvlp_4 contains 5 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   1
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 8 nets.
+
+Circuit 1 contains 5 devices, Circuit 2 contains 5 devices.
+Circuit 1 contains 8 nets,    Circuit 2 contains 8 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o41a_1'
+Circuit sky130_fd_sc_hd__o41a_1 contains 12 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+Circuit contains 15 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o41a_1'
+Circuit sky130_fd_sc_hd__o41a_1 contains 12 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+Circuit contains 15 nets.
+
+Circuit 1 contains 12 devices, Circuit 2 contains 12 devices.
+Circuit 1 contains 15 nets,    Circuit 2 contains 15 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a311o_1'
+Circuit sky130_fd_sc_hd__a311o_1 contains 12 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+Circuit contains 15 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a311o_1'
+Circuit sky130_fd_sc_hd__a311o_1 contains 12 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+Circuit contains 15 nets.
+
+Circuit 1 contains 12 devices, Circuit 2 contains 12 devices.
+Circuit 1 contains 15 nets,    Circuit 2 contains 15 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nand4b_1'
+Circuit sky130_fd_sc_hd__nand4b_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 13 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nand4b_1'
+Circuit sky130_fd_sc_hd__nand4b_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 13 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 13 nets,    Circuit 2 contains 13 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__buf_8'
+Circuit sky130_fd_sc_hd__buf_8 contains 22 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  11
+  Class: sky130_fd_pr__nfet_01v8 instances:  11
+Circuit contains 7 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__buf_8'
+Circuit sky130_fd_sc_hd__buf_8 contains 22 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  11
+  Class: sky130_fd_pr__nfet_01v8 instances:  11
+Circuit contains 7 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__buf_8'
+Circuit sky130_fd_sc_hd__buf_8 contains 4 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   2
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+Circuit contains 7 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__buf_8'
+Circuit sky130_fd_sc_hd__buf_8 contains 4 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   2
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+Circuit contains 7 nets.
+
+Circuit 1 contains 4 devices, Circuit 2 contains 4 devices.
+Circuit 1 contains 7 nets,    Circuit 2 contains 7 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__inv_12'
+Circuit sky130_fd_sc_hd__inv_12 contains 24 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  12
+  Class: sky130_fd_pr__nfet_01v8 instances:  12
+Circuit contains 6 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__inv_12'
+Circuit sky130_fd_sc_hd__inv_12 contains 24 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  12
+  Class: sky130_fd_pr__nfet_01v8 instances:  12
+Circuit contains 6 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__inv_12'
+Circuit sky130_fd_sc_hd__inv_12 contains 2 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   1
+  Class: sky130_fd_pr__nfet_01v8 instances:   1
+Circuit contains 6 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__inv_12'
+Circuit sky130_fd_sc_hd__inv_12 contains 2 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   1
+  Class: sky130_fd_pr__nfet_01v8 instances:   1
+Circuit contains 6 nets.
+
+Circuit 1 contains 2 devices, Circuit 2 contains 2 devices.
+Circuit 1 contains 6 nets,    Circuit 2 contains 6 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__inv_8'
+Circuit sky130_fd_sc_hd__inv_8 contains 16 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   8
+  Class: sky130_fd_pr__nfet_01v8 instances:   8
+Circuit contains 6 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__inv_8'
+Circuit sky130_fd_sc_hd__inv_8 contains 16 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   8
+  Class: sky130_fd_pr__nfet_01v8 instances:   8
+Circuit contains 6 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__inv_8'
+Circuit sky130_fd_sc_hd__inv_8 contains 2 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   1
+  Class: sky130_fd_pr__nfet_01v8 instances:   1
+Circuit contains 6 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__inv_8'
+Circuit sky130_fd_sc_hd__inv_8 contains 2 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   1
+  Class: sky130_fd_pr__nfet_01v8 instances:   1
+Circuit contains 6 nets.
+
+Circuit 1 contains 2 devices, Circuit 2 contains 2 devices.
+Circuit 1 contains 6 nets,    Circuit 2 contains 6 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o31a_1'
+Circuit sky130_fd_sc_hd__o31a_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 13 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o31a_1'
+Circuit sky130_fd_sc_hd__o31a_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 13 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 13 nets,    Circuit 2 contains 13 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nand4_1'
+Circuit sky130_fd_sc_hd__nand4_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 12 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nand4_1'
+Circuit sky130_fd_sc_hd__nand4_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 12 nets.
+
+Circuit 1 contains 8 devices, Circuit 2 contains 8 devices.
+Circuit 1 contains 12 nets,    Circuit 2 contains 12 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__and3b_1'
+Circuit sky130_fd_sc_hd__and3b_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 12 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__and3b_1'
+Circuit sky130_fd_sc_hd__and3b_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 12 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 12 nets,    Circuit 2 contains 12 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__xnor2_1'
+Circuit sky130_fd_sc_hd__xnor2_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 11 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__xnor2_1'
+Circuit sky130_fd_sc_hd__xnor2_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 11 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 11 nets,    Circuit 2 contains 11 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__inv_6'
+Circuit sky130_fd_sc_hd__inv_6 contains 12 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+Circuit contains 6 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__inv_6'
+Circuit sky130_fd_sc_hd__inv_6 contains 12 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+Circuit contains 6 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__inv_6'
+Circuit sky130_fd_sc_hd__inv_6 contains 2 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   1
+  Class: sky130_fd_pr__nfet_01v8 instances:   1
+Circuit contains 6 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__inv_6'
+Circuit sky130_fd_sc_hd__inv_6 contains 2 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   1
+  Class: sky130_fd_pr__nfet_01v8 instances:   1
+Circuit contains 6 nets.
+
+Circuit 1 contains 2 devices, Circuit 2 contains 2 devices.
+Circuit 1 contains 6 nets,    Circuit 2 contains 6 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nor4b_1'
+Circuit sky130_fd_sc_hd__nor4b_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 13 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nor4b_1'
+Circuit sky130_fd_sc_hd__nor4b_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 13 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 13 nets,    Circuit 2 contains 13 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__dlclkp_1'
+Circuit sky130_fd_sc_hd__dlclkp_1 contains 20 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  10
+  Class: sky130_fd_pr__nfet_01v8 instances:   9
+  Class: sky130_fd_pr__special_nfet_01v8 instances:   1
+Circuit contains 17 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__dlclkp_1'
+Circuit sky130_fd_sc_hd__dlclkp_1 contains 20 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  10
+  Class: sky130_fd_pr__nfet_01v8 instances:   9
+  Class: sky130_fd_pr__special_nfet_01v8 instances:   1
+Circuit contains 17 nets.
+
+Circuit 1 contains 20 devices, Circuit 2 contains 20 devices.
+Circuit 1 contains 17 nets,    Circuit 2 contains 17 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__clkinv_2'
+Circuit sky130_fd_sc_hd__clkinv_2 contains 5 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+Circuit contains 6 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__clkinv_2'
+Circuit sky130_fd_sc_hd__clkinv_2 contains 5 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+Circuit contains 6 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__clkinv_2'
+Circuit sky130_fd_sc_hd__clkinv_2 contains 2 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   1
+  Class: sky130_fd_pr__nfet_01v8 instances:   1
+Circuit contains 6 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__clkinv_2'
+Circuit sky130_fd_sc_hd__clkinv_2 contains 2 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   1
+  Class: sky130_fd_pr__nfet_01v8 instances:   1
+Circuit contains 6 nets.
+
+Circuit 1 contains 2 devices, Circuit 2 contains 2 devices.
+Circuit 1 contains 6 nets,    Circuit 2 contains 6 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a41o_1'
+Circuit sky130_fd_sc_hd__a41o_1 contains 12 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+Circuit contains 15 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a41o_1'
+Circuit sky130_fd_sc_hd__a41o_1 contains 12 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+Circuit contains 15 nets.
+
+Circuit 1 contains 12 devices, Circuit 2 contains 12 devices.
+Circuit 1 contains 15 nets,    Circuit 2 contains 15 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nand2b_1'
+Circuit sky130_fd_sc_hd__nand2b_1 contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 9 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nand2b_1'
+Circuit sky130_fd_sc_hd__nand2b_1 contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 9 nets.
+
+Circuit 1 contains 6 devices, Circuit 2 contains 6 devices.
+Circuit 1 contains 9 nets,    Circuit 2 contains 9 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o22ai_1'
+Circuit sky130_fd_sc_hd__o22ai_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 12 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o22ai_1'
+Circuit sky130_fd_sc_hd__o22ai_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 12 nets.
+
+Circuit 1 contains 8 devices, Circuit 2 contains 8 devices.
+Circuit 1 contains 12 nets,    Circuit 2 contains 12 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a31o_1'
+Circuit sky130_fd_sc_hd__a31o_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 13 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a31o_1'
+Circuit sky130_fd_sc_hd__a31o_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 13 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 13 nets,    Circuit 2 contains 13 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o2111ai_1'
+Circuit sky130_fd_sc_hd__o2111ai_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 14 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o2111ai_1'
+Circuit sky130_fd_sc_hd__o2111ai_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 14 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 14 nets,    Circuit 2 contains 14 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a311oi_1'
+Circuit sky130_fd_sc_hd__a311oi_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 14 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a311oi_1'
+Circuit sky130_fd_sc_hd__a311oi_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 14 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 14 nets,    Circuit 2 contains 14 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__lpflow_isobufsrc_1'
+Circuit sky130_fd_sc_hd__lpflow_isobufsrc_1 contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 9 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__lpflow_isobufsrc_1'
+Circuit sky130_fd_sc_hd__lpflow_isobufsrc_1 contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 9 nets.
+
+Circuit 1 contains 6 devices, Circuit 2 contains 6 devices.
+Circuit 1 contains 9 nets,    Circuit 2 contains 9 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a21o_1'
+Circuit sky130_fd_sc_hd__a21o_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 11 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a21o_1'
+Circuit sky130_fd_sc_hd__a21o_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 11 nets.
+
+Circuit 1 contains 8 devices, Circuit 2 contains 8 devices.
+Circuit 1 contains 11 nets,    Circuit 2 contains 11 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__buf_16'
+Circuit sky130_fd_sc_hd__buf_16 contains 44 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  22
+  Class: sky130_fd_pr__nfet_01v8 instances:  22
+Circuit contains 7 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__buf_16'
+Circuit sky130_fd_sc_hd__buf_16 contains 44 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  22
+  Class: sky130_fd_pr__nfet_01v8 instances:  22
+Circuit contains 7 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__buf_16'
+Circuit sky130_fd_sc_hd__buf_16 contains 4 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   2
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+Circuit contains 7 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__buf_16'
+Circuit sky130_fd_sc_hd__buf_16 contains 4 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   2
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+Circuit contains 7 nets.
+
+Circuit 1 contains 4 devices, Circuit 2 contains 4 devices.
+Circuit 1 contains 7 nets,    Circuit 2 contains 7 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__inv_2'
+Circuit sky130_fd_sc_hd__inv_2 contains 4 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   2
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+Circuit contains 6 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__inv_2'
+Circuit sky130_fd_sc_hd__inv_2 contains 4 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   2
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+Circuit contains 6 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__inv_2'
+Circuit sky130_fd_sc_hd__inv_2 contains 2 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   1
+  Class: sky130_fd_pr__nfet_01v8 instances:   1
+Circuit contains 6 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__inv_2'
+Circuit sky130_fd_sc_hd__inv_2 contains 2 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   1
+  Class: sky130_fd_pr__nfet_01v8 instances:   1
+Circuit contains 6 nets.
+
+Circuit 1 contains 2 devices, Circuit 2 contains 2 devices.
+Circuit 1 contains 6 nets,    Circuit 2 contains 6 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a21boi_0'
+Circuit sky130_fd_sc_hd__a21boi_0 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 11 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a21boi_0'
+Circuit sky130_fd_sc_hd__a21boi_0 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 11 nets.
+
+Circuit 1 contains 8 devices, Circuit 2 contains 8 devices.
+Circuit 1 contains 11 nets,    Circuit 2 contains 11 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nand3b_1'
+Circuit sky130_fd_sc_hd__nand3b_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 11 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nand3b_1'
+Circuit sky130_fd_sc_hd__nand3b_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 11 nets.
+
+Circuit 1 contains 8 devices, Circuit 2 contains 8 devices.
+Circuit 1 contains 11 nets,    Circuit 2 contains 11 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a222oi_1'
+Circuit sky130_fd_sc_hd__a222oi_1 contains 12 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+Circuit contains 16 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a222oi_1'
+Circuit sky130_fd_sc_hd__a222oi_1 contains 12 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+Circuit contains 16 nets.
+
+Circuit 1 contains 12 devices, Circuit 2 contains 12 devices.
+Circuit 1 contains 16 nets,    Circuit 2 contains 16 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o21bai_2'
+Circuit sky130_fd_sc_hd__o21bai_2 contains 14 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   7
+  Class: sky130_fd_pr__nfet_01v8 instances:   7
+Circuit contains 11 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o21bai_2'
+Circuit sky130_fd_sc_hd__o21bai_2 contains 14 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   7
+  Class: sky130_fd_pr__nfet_01v8 instances:   7
+Circuit contains 11 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o21bai_2'
+Circuit sky130_fd_sc_hd__o21bai_2 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 11 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o21bai_2'
+Circuit sky130_fd_sc_hd__o21bai_2 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 11 nets.
+
+Circuit 1 contains 8 devices, Circuit 2 contains 8 devices.
+Circuit 1 contains 11 nets,    Circuit 2 contains 11 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__dfrtp_4'
+Circuit sky130_fd_sc_hd__dfrtp_4 contains 34 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  17
+  Class: sky130_fd_pr__nfet_01v8 instances:  13
+  Class: sky130_fd_pr__special_nfet_01v8 instances:   4
+Circuit contains 21 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__dfrtp_4'
+Circuit sky130_fd_sc_hd__dfrtp_4 contains 34 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  17
+  Class: sky130_fd_pr__nfet_01v8 instances:  13
+  Class: sky130_fd_pr__special_nfet_01v8 instances:   4
+Circuit contains 21 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__dfrtp_4'
+Circuit sky130_fd_sc_hd__dfrtp_4 contains 28 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  14
+  Class: sky130_fd_pr__nfet_01v8 instances:  10
+  Class: sky130_fd_pr__special_nfet_01v8 instances:   4
+Circuit contains 21 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__dfrtp_4'
+Circuit sky130_fd_sc_hd__dfrtp_4 contains 28 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  14
+  Class: sky130_fd_pr__nfet_01v8 instances:  10
+  Class: sky130_fd_pr__special_nfet_01v8 instances:   4
+Circuit contains 21 nets.
+
+Circuit 1 contains 28 devices, Circuit 2 contains 28 devices.
+Circuit 1 contains 21 nets,    Circuit 2 contains 21 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o2bb2ai_1'
+Circuit sky130_fd_sc_hd__o2bb2ai_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 13 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o2bb2ai_1'
+Circuit sky130_fd_sc_hd__o2bb2ai_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 13 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 13 nets,    Circuit 2 contains 13 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o32ai_1'
+Circuit sky130_fd_sc_hd__o32ai_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 14 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o32ai_1'
+Circuit sky130_fd_sc_hd__o32ai_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 14 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 14 nets,    Circuit 2 contains 14 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o21ba_1'
+Circuit sky130_fd_sc_hd__o21ba_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 12 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o21ba_1'
+Circuit sky130_fd_sc_hd__o21ba_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 12 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 12 nets,    Circuit 2 contains 12 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__buf_12'
+Circuit sky130_fd_sc_hd__buf_12 contains 32 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  16
+  Class: sky130_fd_pr__nfet_01v8 instances:  16
+Circuit contains 7 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__buf_12'
+Circuit sky130_fd_sc_hd__buf_12 contains 32 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  16
+  Class: sky130_fd_pr__nfet_01v8 instances:  16
+Circuit contains 7 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__buf_12'
+Circuit sky130_fd_sc_hd__buf_12 contains 4 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   2
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+Circuit contains 7 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__buf_12'
+Circuit sky130_fd_sc_hd__buf_12 contains 4 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   2
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+Circuit contains 7 nets.
+
+Circuit 1 contains 4 devices, Circuit 2 contains 4 devices.
+Circuit 1 contains 7 nets,    Circuit 2 contains 7 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nor3b_1'
+Circuit sky130_fd_sc_hd__nor3b_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 11 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nor3b_1'
+Circuit sky130_fd_sc_hd__nor3b_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 11 nets.
+
+Circuit 1 contains 8 devices, Circuit 2 contains 8 devices.
+Circuit 1 contains 11 nets,    Circuit 2 contains 11 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nor4_1'
+Circuit sky130_fd_sc_hd__nor4_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 12 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nor4_1'
+Circuit sky130_fd_sc_hd__nor4_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 12 nets.
+
+Circuit 1 contains 8 devices, Circuit 2 contains 8 devices.
+Circuit 1 contains 12 nets,    Circuit 2 contains 12 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a2bb2oi_1'
+Circuit sky130_fd_sc_hd__a2bb2oi_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 13 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a2bb2oi_1'
+Circuit sky130_fd_sc_hd__a2bb2oi_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 13 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 13 nets,    Circuit 2 contains 13 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__dfrtp_2'
+Circuit sky130_fd_sc_hd__dfrtp_2 contains 30 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  15
+  Class: sky130_fd_pr__nfet_01v8 instances:  11
+  Class: sky130_fd_pr__special_nfet_01v8 instances:   4
+Circuit contains 21 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__dfrtp_2'
+Circuit sky130_fd_sc_hd__dfrtp_2 contains 30 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  15
+  Class: sky130_fd_pr__nfet_01v8 instances:  11
+  Class: sky130_fd_pr__special_nfet_01v8 instances:   4
+Circuit contains 21 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__dfrtp_2'
+Circuit sky130_fd_sc_hd__dfrtp_2 contains 28 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  14
+  Class: sky130_fd_pr__nfet_01v8 instances:  10
+  Class: sky130_fd_pr__special_nfet_01v8 instances:   4
+Circuit contains 21 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__dfrtp_2'
+Circuit sky130_fd_sc_hd__dfrtp_2 contains 28 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  14
+  Class: sky130_fd_pr__nfet_01v8 instances:  10
+  Class: sky130_fd_pr__special_nfet_01v8 instances:   4
+Circuit contains 21 nets.
+
+Circuit 1 contains 28 devices, Circuit 2 contains 28 devices.
+Circuit 1 contains 21 nets,    Circuit 2 contains 21 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a211oi_1'
+Circuit sky130_fd_sc_hd__a211oi_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 12 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a211oi_1'
+Circuit sky130_fd_sc_hd__a211oi_1 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 12 nets.
+
+Circuit 1 contains 8 devices, Circuit 2 contains 8 devices.
+Circuit 1 contains 12 nets,    Circuit 2 contains 12 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o221a_1'
+Circuit sky130_fd_sc_hd__o221a_1 contains 12 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+Circuit contains 15 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o221a_1'
+Circuit sky130_fd_sc_hd__o221a_1 contains 12 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+Circuit contains 15 nets.
+
+Circuit 1 contains 12 devices, Circuit 2 contains 12 devices.
+Circuit 1 contains 15 nets,    Circuit 2 contains 15 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o211a_1'
+Circuit sky130_fd_sc_hd__o211a_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 13 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o211a_1'
+Circuit sky130_fd_sc_hd__o211a_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 13 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 13 nets,    Circuit 2 contains 13 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__and2_0'
+Circuit sky130_fd_sc_hd__and2_0 contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 9 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__and2_0'
+Circuit sky130_fd_sc_hd__and2_0 contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 9 nets.
+
+Circuit 1 contains 6 devices, Circuit 2 contains 6 devices.
+Circuit 1 contains 9 nets,    Circuit 2 contains 9 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__maj3_1'
+Circuit sky130_fd_sc_hd__maj3_1 contains 14 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   7
+  Class: sky130_fd_pr__nfet_01v8 instances:   7
+Circuit contains 15 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__maj3_1'
+Circuit sky130_fd_sc_hd__maj3_1 contains 14 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   7
+  Class: sky130_fd_pr__nfet_01v8 instances:   7
+Circuit contains 15 nets.
+
+Circuit 1 contains 14 devices, Circuit 2 contains 14 devices.
+Circuit 1 contains 15 nets,    Circuit 2 contains 15 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__and2_2'
+Circuit sky130_fd_sc_hd__and2_2 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 9 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__and2_2'
+Circuit sky130_fd_sc_hd__and2_2 contains 8 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   4
+  Class: sky130_fd_pr__nfet_01v8 instances:   4
+Circuit contains 9 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__and2_2'
+Circuit sky130_fd_sc_hd__and2_2 contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 9 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__and2_2'
+Circuit sky130_fd_sc_hd__and2_2 contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 9 nets.
+
+Circuit 1 contains 6 devices, Circuit 2 contains 6 devices.
+Circuit 1 contains 9 nets,    Circuit 2 contains 9 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nor4b_2'
+Circuit sky130_fd_sc_hd__nor4b_2 contains 18 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   9
+  Class: sky130_fd_pr__nfet_01v8 instances:   9
+Circuit contains 13 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nor4b_2'
+Circuit sky130_fd_sc_hd__nor4b_2 contains 18 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   9
+  Class: sky130_fd_pr__nfet_01v8 instances:   9
+Circuit contains 13 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nor4b_2'
+Circuit sky130_fd_sc_hd__nor4b_2 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 13 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nor4b_2'
+Circuit sky130_fd_sc_hd__nor4b_2 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 13 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 13 nets,    Circuit 2 contains 13 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o41ai_1'
+Circuit sky130_fd_sc_hd__o41ai_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 14 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o41ai_1'
+Circuit sky130_fd_sc_hd__o41ai_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 14 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 14 nets,    Circuit 2 contains 14 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__or4_1'
+Circuit sky130_fd_sc_hd__or4_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 13 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__or4_1'
+Circuit sky130_fd_sc_hd__or4_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 13 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 13 nets,    Circuit 2 contains 13 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nand4bb_1'
+Circuit sky130_fd_sc_hd__nand4bb_1 contains 12 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+Circuit contains 14 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nand4bb_1'
+Circuit sky130_fd_sc_hd__nand4bb_1 contains 12 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+Circuit contains 14 nets.
+
+Circuit 1 contains 12 devices, Circuit 2 contains 12 devices.
+Circuit 1 contains 14 nets,    Circuit 2 contains 14 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a32oi_1'
+Circuit sky130_fd_sc_hd__a32oi_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 14 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a32oi_1'
+Circuit sky130_fd_sc_hd__a32oi_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 14 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 14 nets,    Circuit 2 contains 14 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__lpflow_isobufsrc_4'
+Circuit sky130_fd_sc_hd__lpflow_isobufsrc_4 contains 18 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   9
+  Class: sky130_fd_pr__nfet_01v8 instances:   9
+Circuit contains 9 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__lpflow_isobufsrc_4'
+Circuit sky130_fd_sc_hd__lpflow_isobufsrc_4 contains 18 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   9
+  Class: sky130_fd_pr__nfet_01v8 instances:   9
+Circuit contains 9 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__lpflow_isobufsrc_4'
+Circuit sky130_fd_sc_hd__lpflow_isobufsrc_4 contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 9 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__lpflow_isobufsrc_4'
+Circuit sky130_fd_sc_hd__lpflow_isobufsrc_4 contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 9 nets.
+
+Circuit 1 contains 6 devices, Circuit 2 contains 6 devices.
+Circuit 1 contains 9 nets,    Circuit 2 contains 9 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__a21bo_1'
+Circuit sky130_fd_sc_hd__a21bo_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 12 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__a21bo_1'
+Circuit sky130_fd_sc_hd__a21bo_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 12 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 12 nets,    Circuit 2 contains 12 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o311a_1'
+Circuit sky130_fd_sc_hd__o311a_1 contains 12 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+Circuit contains 15 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o311a_1'
+Circuit sky130_fd_sc_hd__o311a_1 contains 12 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+Circuit contains 15 nets.
+
+Circuit 1 contains 12 devices, Circuit 2 contains 12 devices.
+Circuit 1 contains 15 nets,    Circuit 2 contains 15 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nor2b_1'
+Circuit sky130_fd_sc_hd__nor2b_1 contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 9 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nor2b_1'
+Circuit sky130_fd_sc_hd__nor2b_1 contains 6 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   3
+  Class: sky130_fd_pr__nfet_01v8 instances:   3
+Circuit contains 9 nets.
+
+Circuit 1 contains 6 devices, Circuit 2 contains 6 devices.
+Circuit 1 contains 9 nets,    Circuit 2 contains 9 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__o22a_1'
+Circuit sky130_fd_sc_hd__o22a_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 13 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__o22a_1'
+Circuit sky130_fd_sc_hd__o22a_1 contains 10 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   5
+  Class: sky130_fd_pr__nfet_01v8 instances:   5
+Circuit contains 13 nets.
+
+Circuit 1 contains 10 devices, Circuit 2 contains 10 devices.
+Circuit 1 contains 13 nets,    Circuit 2 contains 13 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__and4b_1'
+Circuit sky130_fd_sc_hd__and4b_1 contains 12 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+Circuit contains 14 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__and4b_1'
+Circuit sky130_fd_sc_hd__and4b_1 contains 12 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   6
+  Class: sky130_fd_pr__nfet_01v8 instances:   6
+Circuit contains 14 nets.
+
+Circuit 1 contains 12 devices, Circuit 2 contains 12 devices.
+Circuit 1 contains 14 nets,    Circuit 2 contains 14 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__clkinv_8'
+Circuit sky130_fd_sc_hd__clkinv_8 contains 20 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  12
+  Class: sky130_fd_pr__nfet_01v8 instances:   8
+Circuit contains 6 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__clkinv_8'
+Circuit sky130_fd_sc_hd__clkinv_8 contains 20 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:  12
+  Class: sky130_fd_pr__nfet_01v8 instances:   8
+Circuit contains 6 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__clkinv_8'
+Circuit sky130_fd_sc_hd__clkinv_8 contains 2 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   1
+  Class: sky130_fd_pr__nfet_01v8 instances:   1
+Circuit contains 6 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__clkinv_8'
+Circuit sky130_fd_sc_hd__clkinv_8 contains 2 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   1
+  Class: sky130_fd_pr__nfet_01v8 instances:   1
+Circuit contains 6 nets.
+
+Circuit 1 contains 2 devices, Circuit 2 contains 2 devices.
+Circuit 1 contains 6 nets,    Circuit 2 contains 6 nets.
+
+
+Contents of circuit 1:  Circuit: 'noc_router_v2'
+Circuit noc_router_v2 contains 4961 device instances.
+  Class: sky130_fd_sc_hd__xor2_1 instances:  18
+  Class: sky130_fd_sc_hd__inv_8 instances:   2
+  Class: sky130_fd_sc_hd__nor4b_1 instances:   3
+  Class: sky130_fd_sc_hd__nor2b_1 instances:   6
+  Class: sky130_fd_sc_hd__inv_12 instances:   1
+  Class: sky130_fd_sc_hd__o41ai_1 instances:   4
+  Class: sky130_fd_sc_hd__a311oi_1 instances:   4
+  Class: sky130_fd_sc_hd__clkbuf_4 instances: 293
+  Class: sky130_fd_sc_hd__a211oi_1 instances:  22
+  Class: sky130_fd_sc_hd__nand4bb_1 instances:   2
+  Class: sky130_fd_sc_hd__lpflow_isobufsrc_1 instances:  16
+  Class: sky130_fd_sc_hd__dlclkp_1 instances:  70
+  Class: sky130_fd_sc_hd__a211o_1 instances:  15
+  Class: sky130_fd_sc_hd__dfrtp_2 instances:   8
+  Class: sky130_fd_sc_hd__a221oi_1 instances: 183
+  Class: sky130_fd_sc_hd__a21o_1 instances:   6
+  Class: sky130_fd_sc_hd__o21bai_2 instances:   2
+  Class: sky130_fd_sc_hd__buf_16 instances:  16
+  Class: sky130_fd_sc_hd__a221o_1 instances:  17
+  Class: sky130_fd_sc_hd__nor2_1 instances: 266
+  Class: sky130_fd_sc_hd__inv_6 instances:   1
+  Class: sky130_fd_sc_hd__and2_0 instances:  31
+  Class: sky130_fd_sc_hd__lpflow_isobufsrc_4 instances:   5
+  Class: sky130_fd_sc_hd__a32oi_1 instances:   3
+  Class: sky130_fd_sc_hd__o32ai_1 instances:   3
+  Class: sky130_fd_sc_hd__clkinv_8 instances:   1
+  Class: sky130_fd_sc_hd__o21ba_1 instances:   1
+  Class: sky130_fd_sc_hd__lpflow_inputiso1p_1 instances:  19
+  Class: sky130_fd_sc_hd__mux2i_1 instances: 182
+  Class: sky130_fd_sc_hd__mux4_2 instances:  37
+  Class: sky130_fd_sc_hd__nand2b_1 instances:  25
+  Class: sky130_fd_sc_hd__a21oi_1 instances: 258
+  Class: sky130_fd_sc_hd__nor4_2 instances:   1
+  Class: sky130_fd_sc_hd__xnor2_1 instances:  36
+  Class: sky130_fd_sc_hd__dfxtp_1 instances: 1280
+  Class: sky130_fd_sc_hd__a31oi_1 instances:  34
+  Class: sky130_fd_sc_hd__a311o_1 instances:   2
+  Class: sky130_fd_sc_hd__a222oi_1 instances: 107
+  Class: sky130_fd_sc_hd__nand3b_1 instances:   7
+  Class: sky130_fd_sc_hd__a21bo_1 instances:   1
+  Class: sky130_fd_sc_hd__o21ai_0 instances: 365
+  Class: sky130_fd_sc_hd__o31ai_1 instances:  36
+  Class: sky130_fd_sc_hd__bufinv_16 instances:  12
+  Class: sky130_fd_sc_hd__o22ai_1 instances:  36
+  Class: sky130_fd_sc_hd__a22o_1 instances:  56
+  Class: sky130_fd_sc_hd__and3b_1 instances:   2
+  Class: sky130_fd_sc_hd__clkinv_2 instances:  25
+  Class: sky130_fd_sc_hd__o211ai_1 instances: 112
+  Class: sky130_fd_sc_hd__a22oi_1 instances: 147
+  Class: sky130_fd_sc_hd__o21bai_1 instances:  21
+  Class: sky130_fd_sc_hd__o41a_1 instances:   3
+  Class: sky130_fd_sc_hd__and3_1 instances:  20
+  Class: sky130_fd_sc_hd__o221a_1 instances:   1
+  Class: sky130_fd_sc_hd__a41o_1 instances:   3
+  Class: sky130_fd_sc_hd__o311ai_0 instances:   8
+  Class: sky130_fd_sc_hd__o21ai_2 instances:  10
+  Class: sky130_fd_sc_hd__nor3b_1 instances:   8
+  Class: sky130_fd_sc_hd__o31a_1 instances:   9
+  Class: sky130_fd_sc_hd__buf_8 instances:   6
+  Class: sky130_fd_sc_hd__o2111ai_1 instances:   7
+  Class: sky130_fd_sc_hd__buf_12 instances:  14
+  Class: sky130_fd_sc_hd__clkinv_1 instances: 143
+  Class: sky130_fd_sc_hd__a21boi_0 instances:   7
+  Class: sky130_fd_sc_hd__inv_2 instances:   1
+  Class: sky130_fd_sc_hd__diode_2 instances:  31
+  Class: sky130_fd_sc_hd__o31ai_2 instances:   2
+  Class: sky130_fd_sc_hd__nand3_1 instances:  76
+  Class: sky130_fd_sc_hd__or3_1 instances:   5
+  Class: sky130_fd_sc_hd__nand4_1 instances:  10
+  Class: sky130_fd_sc_hd__a32o_1 instances:   4
+  Class: sky130_fd_sc_hd__o311a_1 instances:   5
+  Class: sky130_fd_sc_hd__a2bb2oi_1 instances:   1
+  Class: sky130_fd_sc_hd__nor3_1 instances:  33
+  Class: sky130_fd_sc_hd__or4_1 instances:   1
+  Class: sky130_fd_sc_hd__mux2_1 instances:  12
+  Class: sky130_fd_sc_hd__dfrtp_4 instances:   3
+  Class: sky130_fd_sc_hd__o22a_1 instances:   2
+  Class: sky130_fd_sc_hd__maj3_1 instances:   4
+  Class: sky130_fd_sc_hd__and4b_1 instances:   1
+  Class: sky130_fd_sc_hd__o221ai_1 instances:  25
+  Class: sky130_fd_sc_hd__nor4b_2 instances:   1
+  Class: sky130_fd_sc_hd__a41oi_1 instances:  13
+  Class: sky130_fd_sc_hd__nor4_1 instances:  18
+  Class: sky130_fd_sc_hd__o211a_1 instances:   6
+  Class: sky130_fd_sc_hd__a31o_1 instances:   7
+  Class: sky130_fd_sc_hd__o21a_1 instances:  15
+  Class: sky130_fd_sc_hd__nand2_1 instances: 480
+  Class: sky130_fd_sc_hd__clkbuf_1 instances:  58
+  Class: sky130_fd_sc_hd__and2_2 instances:  10
+  Class: sky130_fd_sc_hd__o2bb2ai_1 instances:   1
+  Class: sky130_fd_sc_hd__dfrtp_1 instances:  84
+  Class: sky130_fd_sc_hd__a2111oi_0 instances:   8
+  Class: sky130_fd_sc_hd__nand4b_1 instances:   3
+  Class: sky130_fd_sc_hd__clkinvlp_4 instances:   2
+Circuit contains 5104 nets.
+Contents of circuit 2:  Circuit: 'noc_router_v2'
+Circuit noc_router_v2 contains 4961 device instances.
+  Class: sky130_fd_sc_hd__xor2_1 instances:  18
+  Class: sky130_fd_sc_hd__inv_8 instances:   2
+  Class: sky130_fd_sc_hd__nor4b_1 instances:   3
+  Class: sky130_fd_sc_hd__nor2b_1 instances:   6
+  Class: sky130_fd_sc_hd__inv_12 instances:   1
+  Class: sky130_fd_sc_hd__o41ai_1 instances:   4
+  Class: sky130_fd_sc_hd__clkbuf_4 instances: 293
+  Class: sky130_fd_sc_hd__a311oi_1 instances:   4
+  Class: sky130_fd_sc_hd__a211oi_1 instances:  22
+  Class: sky130_fd_sc_hd__nand4bb_1 instances:   2
+  Class: sky130_fd_sc_hd__lpflow_isobufsrc_1 instances:  16
+  Class: sky130_fd_sc_hd__dlclkp_1 instances:  70
+  Class: sky130_fd_sc_hd__a211o_1 instances:  15
+  Class: sky130_fd_sc_hd__dfrtp_2 instances:   8
+  Class: sky130_fd_sc_hd__a221oi_1 instances: 183
+  Class: sky130_fd_sc_hd__a21o_1 instances:   6
+  Class: sky130_fd_sc_hd__o21bai_2 instances:   2
+  Class: sky130_fd_sc_hd__buf_16 instances:  16
+  Class: sky130_fd_sc_hd__a221o_1 instances:  17
+  Class: sky130_fd_sc_hd__nor2_1 instances: 266
+  Class: sky130_fd_sc_hd__inv_6 instances:   1
+  Class: sky130_fd_sc_hd__and2_0 instances:  31
+  Class: sky130_fd_sc_hd__lpflow_isobufsrc_4 instances:   5
+  Class: sky130_fd_sc_hd__a32oi_1 instances:   3
+  Class: sky130_fd_sc_hd__o32ai_1 instances:   3
+  Class: sky130_fd_sc_hd__clkinv_8 instances:   1
+  Class: sky130_fd_sc_hd__o21ba_1 instances:   1
+  Class: sky130_fd_sc_hd__lpflow_inputiso1p_1 instances:  19
+  Class: sky130_fd_sc_hd__mux2i_1 instances: 182
+  Class: sky130_fd_sc_hd__mux4_2 instances:  37
+  Class: sky130_fd_sc_hd__nand2b_1 instances:  25
+  Class: sky130_fd_sc_hd__a21oi_1 instances: 258
+  Class: sky130_fd_sc_hd__nor4_2 instances:   1
+  Class: sky130_fd_sc_hd__xnor2_1 instances:  36
+  Class: sky130_fd_sc_hd__dfxtp_1 instances: 1280
+  Class: sky130_fd_sc_hd__a31oi_1 instances:  34
+  Class: sky130_fd_sc_hd__a311o_1 instances:   2
+  Class: sky130_fd_sc_hd__a222oi_1 instances: 107
+  Class: sky130_fd_sc_hd__nand3b_1 instances:   7
+  Class: sky130_fd_sc_hd__a21bo_1 instances:   1
+  Class: sky130_fd_sc_hd__o21ai_0 instances: 365
+  Class: sky130_fd_sc_hd__o31ai_1 instances:  36
+  Class: sky130_fd_sc_hd__bufinv_16 instances:  12
+  Class: sky130_fd_sc_hd__o22ai_1 instances:  36
+  Class: sky130_fd_sc_hd__a22o_1 instances:  56
+  Class: sky130_fd_sc_hd__and3b_1 instances:   2
+  Class: sky130_fd_sc_hd__clkinv_2 instances:  25
+  Class: sky130_fd_sc_hd__o211ai_1 instances: 112
+  Class: sky130_fd_sc_hd__a22oi_1 instances: 147
+  Class: sky130_fd_sc_hd__o21bai_1 instances:  21
+  Class: sky130_fd_sc_hd__o41a_1 instances:   3
+  Class: sky130_fd_sc_hd__and3_1 instances:  20
+  Class: sky130_fd_sc_hd__o221a_1 instances:   1
+  Class: sky130_fd_sc_hd__o311ai_0 instances:   8
+  Class: sky130_fd_sc_hd__a41o_1 instances:   3
+  Class: sky130_fd_sc_hd__o21ai_2 instances:  10
+  Class: sky130_fd_sc_hd__nor3b_1 instances:   8
+  Class: sky130_fd_sc_hd__o31a_1 instances:   9
+  Class: sky130_fd_sc_hd__buf_8 instances:   6
+  Class: sky130_fd_sc_hd__o2111ai_1 instances:   7
+  Class: sky130_fd_sc_hd__buf_12 instances:  14
+  Class: sky130_fd_sc_hd__clkinv_1 instances: 143
+  Class: sky130_fd_sc_hd__a21boi_0 instances:   7
+  Class: sky130_fd_sc_hd__inv_2 instances:   1
+  Class: sky130_fd_sc_hd__diode_2 instances:  31
+  Class: sky130_fd_sc_hd__o31ai_2 instances:   2
+  Class: sky130_fd_sc_hd__nand3_1 instances:  76
+  Class: sky130_fd_sc_hd__or3_1 instances:   5
+  Class: sky130_fd_sc_hd__nand4_1 instances:  10
+  Class: sky130_fd_sc_hd__a32o_1 instances:   4
+  Class: sky130_fd_sc_hd__o311a_1 instances:   5
+  Class: sky130_fd_sc_hd__a2bb2oi_1 instances:   1
+  Class: sky130_fd_sc_hd__nor3_1 instances:  33
+  Class: sky130_fd_sc_hd__or4_1 instances:   1
+  Class: sky130_fd_sc_hd__mux2_1 instances:  12
+  Class: sky130_fd_sc_hd__dfrtp_4 instances:   3
+  Class: sky130_fd_sc_hd__o22a_1 instances:   2
+  Class: sky130_fd_sc_hd__maj3_1 instances:   4
+  Class: sky130_fd_sc_hd__and4b_1 instances:   1
+  Class: sky130_fd_sc_hd__o221ai_1 instances:  25
+  Class: sky130_fd_sc_hd__nor4b_2 instances:   1
+  Class: sky130_fd_sc_hd__a41oi_1 instances:  13
+  Class: sky130_fd_sc_hd__nor4_1 instances:  18
+  Class: sky130_fd_sc_hd__o211a_1 instances:   6
+  Class: sky130_fd_sc_hd__a31o_1 instances:   7
+  Class: sky130_fd_sc_hd__o21a_1 instances:  15
+  Class: sky130_fd_sc_hd__nand2_1 instances: 480
+  Class: sky130_fd_sc_hd__clkbuf_1 instances:  58
+  Class: sky130_fd_sc_hd__and2_2 instances:  10
+  Class: sky130_fd_sc_hd__o2bb2ai_1 instances:   1
+  Class: sky130_fd_sc_hd__dfrtp_1 instances:  84
+  Class: sky130_fd_sc_hd__a2111oi_0 instances:   8
+  Class: sky130_fd_sc_hd__nand4b_1 instances:   3
+  Class: sky130_fd_sc_hd__clkinvlp_4 instances:   2
+Circuit contains 5104 nets.
+
+Circuit was modified by parallel/series device merging.
+New circuit summary:
+
+Contents of circuit 1:  Circuit: 'noc_router_v2'
+Circuit noc_router_v2 contains 4940 device instances.
+  Class: sky130_fd_sc_hd__xor2_1 instances:  18
+  Class: sky130_fd_sc_hd__inv_8 instances:   2
+  Class: sky130_fd_sc_hd__nor4b_1 instances:   3
+  Class: sky130_fd_sc_hd__nor2b_1 instances:   6
+  Class: sky130_fd_sc_hd__inv_12 instances:   1
+  Class: sky130_fd_sc_hd__o41ai_1 instances:   4
+  Class: sky130_fd_sc_hd__a311oi_1 instances:   4
+  Class: sky130_fd_sc_hd__clkbuf_4 instances: 293
+  Class: sky130_fd_sc_hd__a211oi_1 instances:  22
+  Class: sky130_fd_sc_hd__nand4bb_1 instances:   2
+  Class: sky130_fd_sc_hd__lpflow_isobufsrc_1 instances:  16
+  Class: sky130_fd_sc_hd__dlclkp_1 instances:  70
+  Class: sky130_fd_sc_hd__a211o_1 instances:  15
+  Class: sky130_fd_sc_hd__dfrtp_2 instances:   8
+  Class: sky130_fd_sc_hd__a221oi_1 instances: 183
+  Class: sky130_fd_sc_hd__a21o_1 instances:   6
+  Class: sky130_fd_sc_hd__o21bai_2 instances:   2
+  Class: sky130_fd_sc_hd__buf_16 instances:  16
+  Class: sky130_fd_sc_hd__a221o_1 instances:  17
+  Class: sky130_fd_sc_hd__nor2_1 instances: 266
+  Class: sky130_fd_sc_hd__inv_6 instances:   1
+  Class: sky130_fd_sc_hd__and2_0 instances:  31
+  Class: sky130_fd_sc_hd__lpflow_isobufsrc_4 instances:   5
+  Class: sky130_fd_sc_hd__a32oi_1 instances:   3
+  Class: sky130_fd_sc_hd__o32ai_1 instances:   3
+  Class: sky130_fd_sc_hd__clkinv_8 instances:   1
+  Class: sky130_fd_sc_hd__o21ba_1 instances:   1
+  Class: sky130_fd_sc_hd__lpflow_inputiso1p_1 instances:  19
+  Class: sky130_fd_sc_hd__mux2i_1 instances: 182
+  Class: sky130_fd_sc_hd__mux4_2 instances:  37
+  Class: sky130_fd_sc_hd__nand2b_1 instances:  25
+  Class: sky130_fd_sc_hd__a21oi_1 instances: 258
+  Class: sky130_fd_sc_hd__nor4_2 instances:   1
+  Class: sky130_fd_sc_hd__xnor2_1 instances:  36
+  Class: sky130_fd_sc_hd__dfxtp_1 instances: 1280
+  Class: sky130_fd_sc_hd__a31oi_1 instances:  34
+  Class: sky130_fd_sc_hd__a311o_1 instances:   2
+  Class: sky130_fd_sc_hd__a222oi_1 instances: 107
+  Class: sky130_fd_sc_hd__nand3b_1 instances:   7
+  Class: sky130_fd_sc_hd__a21bo_1 instances:   1
+  Class: sky130_fd_sc_hd__o21ai_0 instances: 365
+  Class: sky130_fd_sc_hd__o31ai_1 instances:  36
+  Class: sky130_fd_sc_hd__bufinv_16 instances:  12
+  Class: sky130_fd_sc_hd__o22ai_1 instances:  36
+  Class: sky130_fd_sc_hd__a22o_1 instances:  56
+  Class: sky130_fd_sc_hd__and3b_1 instances:   2
+  Class: sky130_fd_sc_hd__clkinv_2 instances:  25
+  Class: sky130_fd_sc_hd__o211ai_1 instances: 112
+  Class: sky130_fd_sc_hd__a22oi_1 instances: 147
+  Class: sky130_fd_sc_hd__o21bai_1 instances:  21
+  Class: sky130_fd_sc_hd__o41a_1 instances:   3
+  Class: sky130_fd_sc_hd__and3_1 instances:  20
+  Class: sky130_fd_sc_hd__o221a_1 instances:   1
+  Class: sky130_fd_sc_hd__a41o_1 instances:   3
+  Class: sky130_fd_sc_hd__o311ai_0 instances:   8
+  Class: sky130_fd_sc_hd__o21ai_2 instances:  10
+  Class: sky130_fd_sc_hd__nor3b_1 instances:   8
+  Class: sky130_fd_sc_hd__o31a_1 instances:   9
+  Class: sky130_fd_sc_hd__buf_8 instances:   6
+  Class: sky130_fd_sc_hd__o2111ai_1 instances:   7
+  Class: sky130_fd_sc_hd__buf_12 instances:  14
+  Class: sky130_fd_sc_hd__clkinv_1 instances: 143
+  Class: sky130_fd_sc_hd__a21boi_0 instances:   7
+  Class: sky130_fd_sc_hd__inv_2 instances:   1
+  Class: sky130_fd_sc_hd__diode_2 instances:  10
+  Class: sky130_fd_sc_hd__o31ai_2 instances:   2
+  Class: sky130_fd_sc_hd__nand3_1 instances:  76
+  Class: sky130_fd_sc_hd__or3_1 instances:   5
+  Class: sky130_fd_sc_hd__nand4_1 instances:  10
+  Class: sky130_fd_sc_hd__a32o_1 instances:   4
+  Class: sky130_fd_sc_hd__o311a_1 instances:   5
+  Class: sky130_fd_sc_hd__a2bb2oi_1 instances:   1
+  Class: sky130_fd_sc_hd__nor3_1 instances:  33
+  Class: sky130_fd_sc_hd__or4_1 instances:   1
+  Class: sky130_fd_sc_hd__mux2_1 instances:  12
+  Class: sky130_fd_sc_hd__dfrtp_4 instances:   3
+  Class: sky130_fd_sc_hd__o22a_1 instances:   2
+  Class: sky130_fd_sc_hd__maj3_1 instances:   4
+  Class: sky130_fd_sc_hd__and4b_1 instances:   1
+  Class: sky130_fd_sc_hd__o221ai_1 instances:  25
+  Class: sky130_fd_sc_hd__nor4b_2 instances:   1
+  Class: sky130_fd_sc_hd__a41oi_1 instances:  13
+  Class: sky130_fd_sc_hd__nor4_1 instances:  18
+  Class: sky130_fd_sc_hd__o211a_1 instances:   6
+  Class: sky130_fd_sc_hd__a31o_1 instances:   7
+  Class: sky130_fd_sc_hd__o21a_1 instances:  15
+  Class: sky130_fd_sc_hd__nand2_1 instances: 480
+  Class: sky130_fd_sc_hd__clkbuf_1 instances:  58
+  Class: sky130_fd_sc_hd__and2_2 instances:  10
+  Class: sky130_fd_sc_hd__o2bb2ai_1 instances:   1
+  Class: sky130_fd_sc_hd__dfrtp_1 instances:  84
+  Class: sky130_fd_sc_hd__a2111oi_0 instances:   8
+  Class: sky130_fd_sc_hd__nand4b_1 instances:   3
+  Class: sky130_fd_sc_hd__clkinvlp_4 instances:   2
+Circuit contains 5104 nets.
+Contents of circuit 2:  Circuit: 'noc_router_v2'
+Circuit noc_router_v2 contains 4940 device instances.
+  Class: sky130_fd_sc_hd__xor2_1 instances:  18
+  Class: sky130_fd_sc_hd__inv_8 instances:   2
+  Class: sky130_fd_sc_hd__nor4b_1 instances:   3
+  Class: sky130_fd_sc_hd__nor2b_1 instances:   6
+  Class: sky130_fd_sc_hd__inv_12 instances:   1
+  Class: sky130_fd_sc_hd__o41ai_1 instances:   4
+  Class: sky130_fd_sc_hd__clkbuf_4 instances: 293
+  Class: sky130_fd_sc_hd__a311oi_1 instances:   4
+  Class: sky130_fd_sc_hd__a211oi_1 instances:  22
+  Class: sky130_fd_sc_hd__nand4bb_1 instances:   2
+  Class: sky130_fd_sc_hd__lpflow_isobufsrc_1 instances:  16
+  Class: sky130_fd_sc_hd__dlclkp_1 instances:  70
+  Class: sky130_fd_sc_hd__a211o_1 instances:  15
+  Class: sky130_fd_sc_hd__dfrtp_2 instances:   8
+  Class: sky130_fd_sc_hd__a221oi_1 instances: 183
+  Class: sky130_fd_sc_hd__a21o_1 instances:   6
+  Class: sky130_fd_sc_hd__o21bai_2 instances:   2
+  Class: sky130_fd_sc_hd__buf_16 instances:  16
+  Class: sky130_fd_sc_hd__a221o_1 instances:  17
+  Class: sky130_fd_sc_hd__nor2_1 instances: 266
+  Class: sky130_fd_sc_hd__inv_6 instances:   1
+  Class: sky130_fd_sc_hd__and2_0 instances:  31
+  Class: sky130_fd_sc_hd__lpflow_isobufsrc_4 instances:   5
+  Class: sky130_fd_sc_hd__a32oi_1 instances:   3
+  Class: sky130_fd_sc_hd__o32ai_1 instances:   3
+  Class: sky130_fd_sc_hd__clkinv_8 instances:   1
+  Class: sky130_fd_sc_hd__o21ba_1 instances:   1
+  Class: sky130_fd_sc_hd__lpflow_inputiso1p_1 instances:  19
+  Class: sky130_fd_sc_hd__mux2i_1 instances: 182
+  Class: sky130_fd_sc_hd__mux4_2 instances:  37
+  Class: sky130_fd_sc_hd__nand2b_1 instances:  25
+  Class: sky130_fd_sc_hd__a21oi_1 instances: 258
+  Class: sky130_fd_sc_hd__nor4_2 instances:   1
+  Class: sky130_fd_sc_hd__xnor2_1 instances:  36
+  Class: sky130_fd_sc_hd__dfxtp_1 instances: 1280
+  Class: sky130_fd_sc_hd__a31oi_1 instances:  34
+  Class: sky130_fd_sc_hd__a311o_1 instances:   2
+  Class: sky130_fd_sc_hd__a222oi_1 instances: 107
+  Class: sky130_fd_sc_hd__nand3b_1 instances:   7
+  Class: sky130_fd_sc_hd__a21bo_1 instances:   1
+  Class: sky130_fd_sc_hd__o21ai_0 instances: 365
+  Class: sky130_fd_sc_hd__o31ai_1 instances:  36
+  Class: sky130_fd_sc_hd__bufinv_16 instances:  12
+  Class: sky130_fd_sc_hd__o22ai_1 instances:  36
+  Class: sky130_fd_sc_hd__a22o_1 instances:  56
+  Class: sky130_fd_sc_hd__and3b_1 instances:   2
+  Class: sky130_fd_sc_hd__clkinv_2 instances:  25
+  Class: sky130_fd_sc_hd__o211ai_1 instances: 112
+  Class: sky130_fd_sc_hd__a22oi_1 instances: 147
+  Class: sky130_fd_sc_hd__o21bai_1 instances:  21
+  Class: sky130_fd_sc_hd__o41a_1 instances:   3
+  Class: sky130_fd_sc_hd__and3_1 instances:  20
+  Class: sky130_fd_sc_hd__o221a_1 instances:   1
+  Class: sky130_fd_sc_hd__o311ai_0 instances:   8
+  Class: sky130_fd_sc_hd__a41o_1 instances:   3
+  Class: sky130_fd_sc_hd__o21ai_2 instances:  10
+  Class: sky130_fd_sc_hd__nor3b_1 instances:   8
+  Class: sky130_fd_sc_hd__o31a_1 instances:   9
+  Class: sky130_fd_sc_hd__buf_8 instances:   6
+  Class: sky130_fd_sc_hd__o2111ai_1 instances:   7
+  Class: sky130_fd_sc_hd__buf_12 instances:  14
+  Class: sky130_fd_sc_hd__clkinv_1 instances: 143
+  Class: sky130_fd_sc_hd__a21boi_0 instances:   7
+  Class: sky130_fd_sc_hd__inv_2 instances:   1
+  Class: sky130_fd_sc_hd__diode_2 instances:  10
+  Class: sky130_fd_sc_hd__o31ai_2 instances:   2
+  Class: sky130_fd_sc_hd__nand3_1 instances:  76
+  Class: sky130_fd_sc_hd__or3_1 instances:   5
+  Class: sky130_fd_sc_hd__nand4_1 instances:  10
+  Class: sky130_fd_sc_hd__a32o_1 instances:   4
+  Class: sky130_fd_sc_hd__o311a_1 instances:   5
+  Class: sky130_fd_sc_hd__a2bb2oi_1 instances:   1
+  Class: sky130_fd_sc_hd__nor3_1 instances:  33
+  Class: sky130_fd_sc_hd__or4_1 instances:   1
+  Class: sky130_fd_sc_hd__mux2_1 instances:  12
+  Class: sky130_fd_sc_hd__dfrtp_4 instances:   3
+  Class: sky130_fd_sc_hd__o22a_1 instances:   2
+  Class: sky130_fd_sc_hd__maj3_1 instances:   4
+  Class: sky130_fd_sc_hd__and4b_1 instances:   1
+  Class: sky130_fd_sc_hd__o221ai_1 instances:  25
+  Class: sky130_fd_sc_hd__nor4b_2 instances:   1
+  Class: sky130_fd_sc_hd__a41oi_1 instances:  13
+  Class: sky130_fd_sc_hd__nor4_1 instances:  18
+  Class: sky130_fd_sc_hd__o211a_1 instances:   6
+  Class: sky130_fd_sc_hd__a31o_1 instances:   7
+  Class: sky130_fd_sc_hd__o21a_1 instances:  15
+  Class: sky130_fd_sc_hd__nand2_1 instances: 480
+  Class: sky130_fd_sc_hd__clkbuf_1 instances:  58
+  Class: sky130_fd_sc_hd__and2_2 instances:  10
+  Class: sky130_fd_sc_hd__o2bb2ai_1 instances:   1
+  Class: sky130_fd_sc_hd__dfrtp_1 instances:  84
+  Class: sky130_fd_sc_hd__a2111oi_0 instances:   8
+  Class: sky130_fd_sc_hd__nand4b_1 instances:   3
+  Class: sky130_fd_sc_hd__clkinvlp_4 instances:   2
+Circuit contains 5104 nets.
+
+Circuit 1 contains 4940 devices, Circuit 2 contains 4940 devices.
+Circuit 1 contains 5104 nets,    Circuit 2 contains 5104 nets.
+
+
+Final result: 
+Circuits match uniquely.
+.
+Logging to file "physical/lvs/G01_native_LVS_report.txt" disabled
+LVS Done.

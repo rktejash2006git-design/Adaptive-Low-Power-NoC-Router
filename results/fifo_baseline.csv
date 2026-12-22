@@ -1,0 +1,13 @@
+Parameter,Value
+Design,Baseline FIFO V0
+Data width,32
+FIFO depth,8
+Storage bits,256
+Simulated frequency MHz,50
+Wires,264
+Wire bits,587
+Total cells,547
+Flip-flops,266
+Multiplexers,224
+Other logic gates,57
+Technology,Generic Yosys

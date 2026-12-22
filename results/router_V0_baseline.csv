@@ -1,0 +1,18 @@
+Parameter,Value
+Architecture,V0 Conventional NoC Router
+Target technology,SKY130
+Router ports,5
+Flit width,32
+FIFO depth,8
+Total storage bits,1280
+Simulated frequency MHz,50
+Wires,4727
+Wire bits,7721
+Total cells,6355
+Flip-flops,1375
+Multiplexers,2150
+Other logic gates,2830
+Directed flits sent,7
+Directed flits received,7
+Observed directed test errors,0
+Synthesis technology,Generic Yosys

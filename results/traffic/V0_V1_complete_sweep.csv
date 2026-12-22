@@ -1,0 +1,7 @@
+Injection_percent,V0_power_mW,V1_power_mW,Power_reduction_percent,Flits_received,Throughput_flits_per_cycle,Average_latency_cycles,Maximum_latency_cycles
+0,3.160,0.249,92.12,0,0,NA,NA
+10,3.340,0.434,87.01,5029,0.5029,1.0996,5
+25,3.590,0.688,80.84,12474,1.2472,1.5227,16
+50,3.770,0.898,76.18,19865,1.9835,15.6182,39
+75,3.760,0.900,76.06,20002,1.9960,18.5663,39
+100,3.740,0.892,76.15,19843,1.9801,19.1629,39

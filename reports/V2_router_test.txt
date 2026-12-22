@@ -1,0 +1,16 @@
+VCD info: dumpfile waveforms/noc_router_v2.vcd opened for output.
+PASS: Output 0, Data=40000064
+PASS: Output 1, Data=700000c8
+PASS: Output 2, Data=d000012c
+PASS: Output 3, Data=10000190
+PASS: Output 4, Data=500001f4
+PASS: Backpressure stability
+PASS: Output 2, Data=d0000258
+PASS: Output 2, Data=d00002bc
+==============================
+BASELINE NOC ROUTER RESULTS
+Flits sent     : 7
+Flits received : 7
+ALL ROUTER TESTS PASSED
+==============================
+tb/tb_V2_router.v:189: $finish called at 780000 (1ps)

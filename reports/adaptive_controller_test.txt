@@ -1,0 +1,14 @@
+VCD info: dumpfile waveforms/adaptive_controller.vcd opened for output.
+PASS: Default bypass mode
+PASS: Successful bypass
+PASS: First miss detected
+PASS: Miss history cleared
+PASS: Congestion detected
+PASS: Bypass disabled
+PASS: Four-cycle cooldown
+PASS: Automatic bypass recovery
+PASS: Recovered bypass operation
+================================
+ALL ADAPTIVE CONTROLLER TESTS PASSED
+================================
+tb/tb_adaptive_controller.v:122: $finish called at 271000 (1ps)

@@ -1,0 +1,21 @@
+
+read_verilog -sv rtl/noc_crossbar.v
+
+hierarchy -check -top noc_crossbar
+
+proc
+opt
+
+show -format dot -prefix synthesis/crossbar_rtl
+
+synth -top noc_crossbar
+
+check
+
+tee -o reports/crossbar_baseline_stats.txt stat
+
+write_verilog -noattr synthesis/crossbar_netlist.v
+
+write_json synthesis/crossbar_netlist.json
+
+show -format dot -prefix synthesis/crossbar_gates
